@@ -1,0 +1,2335 @@
+{
+  "repository": "0609x/CET46-Resources",
+  "commit": "33acccdc09c4718860d67da3ac34ec0937b21c52",
+  "year_start": 2016,
+  "year_end": 2025,
+  "source_url": "https://github.com/0609x/CET46-Resources",
+  "retrieved_on": "2026-10-20",
+  "license_status": "Repository has no blanket license; retain source attribution; local reference collection.",
+  "files": [
+    {
+      "path": "六级真题/2016.06/真题PDF/2016.06六级第1套真题【可复制可搜索，打印首选】.pdf",
+      "aliases": [],
+      "sha": "19db6322a6d63b25b7e3444af14896e97fcd3571",
+      "size": 8605503,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98/2016.06/%E7%9C%9F%E9%A2%98PDF/2016.06%E5%85%AD%E7%BA%A7%E7%AC%AC1%E5%A5%97%E7%9C%9F%E9%A2%98%E3%80%90%E5%8F%AF%E5%A4%8D%E5%88%B6%E5%8F%AF%E6%90%9C%E7%B4%A2%EF%BC%8C%E6%89%93%E5%8D%B0%E9%A6%96%E9%80%89%E3%80%91.pdf"
+    },
+    {
+      "path": "六级真题/2016.06/真题PDF/2016.06六级第2套真题【可复制可搜索，打印首选】.pdf",
+      "aliases": [],
+      "sha": "1cb836a9af39fc88432693b664bb092aab5b5bb4",
+      "size": 2224226,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98/2016.06/%E7%9C%9F%E9%A2%98PDF/2016.06%E5%85%AD%E7%BA%A7%E7%AC%AC2%E5%A5%97%E7%9C%9F%E9%A2%98%E3%80%90%E5%8F%AF%E5%A4%8D%E5%88%B6%E5%8F%AF%E6%90%9C%E7%B4%A2%EF%BC%8C%E6%89%93%E5%8D%B0%E9%A6%96%E9%80%89%E3%80%91.pdf"
+    },
+    {
+      "path": "六级真题/2016.06/真题PDF/2016.06六级第3套真题【可复制可搜索，打印首选】.pdf",
+      "aliases": [],
+      "sha": "defc553ccef294613f56daf0b6f78b603b851a71",
+      "size": 1970198,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98/2016.06/%E7%9C%9F%E9%A2%98PDF/2016.06%E5%85%AD%E7%BA%A7%E7%AC%AC3%E5%A5%97%E7%9C%9F%E9%A2%98%E3%80%90%E5%8F%AF%E5%A4%8D%E5%88%B6%E5%8F%AF%E6%90%9C%E7%B4%A2%EF%BC%8C%E6%89%93%E5%8D%B0%E9%A6%96%E9%80%89%E3%80%91.pdf"
+    },
+    {
+      "path": "六级真题/2016.06/真题Word/2016年06月六级真题（第1套）.doc",
+      "aliases": [],
+      "sha": "fecbef5858c12eacc2c19d1c7b7c1b0ca8f8aa09",
+      "size": 84992,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98/2016.06/%E7%9C%9F%E9%A2%98Word/2016%E5%B9%B406%E6%9C%88%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98%EF%BC%88%E7%AC%AC1%E5%A5%97%EF%BC%89.doc"
+    },
+    {
+      "path": "六级真题/2016.06/真题Word/2016年06月六级真题（第2套）.doc",
+      "aliases": [],
+      "sha": "023fd55ae8153181f45ecb2d1daee36f2297c625",
+      "size": 80384,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98/2016.06/%E7%9C%9F%E9%A2%98Word/2016%E5%B9%B406%E6%9C%88%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98%EF%BC%88%E7%AC%AC2%E5%A5%97%EF%BC%89.doc"
+    },
+    {
+      "path": "六级真题/2016.06/真题Word/2016年06月六级真题（第3套）.doc",
+      "aliases": [],
+      "sha": "0fc7cd57ad33bda98f5ee802d1f186de1102eca2",
+      "size": 70656,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98/2016.06/%E7%9C%9F%E9%A2%98Word/2016%E5%B9%B406%E6%9C%88%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98%EF%BC%88%E7%AC%AC3%E5%A5%97%EF%BC%89.doc"
+    },
+    {
+      "path": "六级真题/2016.06/答案解析/2016.06英语六级考试第1套解析.pdf",
+      "aliases": [],
+      "sha": "94d23c23bedaf40f3e5c750c90dda70561111726",
+      "size": 9250772,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98/2016.06/%E7%AD%94%E6%A1%88%E8%A7%A3%E6%9E%90/2016.06%E8%8B%B1%E8%AF%AD%E5%85%AD%E7%BA%A7%E8%80%83%E8%AF%95%E7%AC%AC1%E5%A5%97%E8%A7%A3%E6%9E%90.pdf"
+    },
+    {
+      "path": "六级真题/2016.06/答案解析/2016.06英语六级考试第2套解析.pdf",
+      "aliases": [],
+      "sha": "c54f1826ece6257981c55042b49dc3e12bc73f76",
+      "size": 8856436,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98/2016.06/%E7%AD%94%E6%A1%88%E8%A7%A3%E6%9E%90/2016.06%E8%8B%B1%E8%AF%AD%E5%85%AD%E7%BA%A7%E8%80%83%E8%AF%95%E7%AC%AC2%E5%A5%97%E8%A7%A3%E6%9E%90.pdf"
+    },
+    {
+      "path": "六级真题/2016.06/答案解析/2016.06英语六级考试第3套解析.pdf",
+      "aliases": [],
+      "sha": "79ad78093b7e61a0d0db345c923e1591b268ad22",
+      "size": 4515755,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98/2016.06/%E7%AD%94%E6%A1%88%E8%A7%A3%E6%9E%90/2016.06%E8%8B%B1%E8%AF%AD%E5%85%AD%E7%BA%A7%E8%80%83%E8%AF%95%E7%AC%AC3%E5%A5%97%E8%A7%A3%E6%9E%90.pdf"
+    },
+    {
+      "path": "六级真题/2016.12/真题PDF/2016.12六级第1套试题【可复制可搜索，打印首选】.pdf",
+      "aliases": [],
+      "sha": "1daa04417e8801b442f1fb084531a45b050d8bdd",
+      "size": 7911955,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98/2016.12/%E7%9C%9F%E9%A2%98PDF/2016.12%E5%85%AD%E7%BA%A7%E7%AC%AC1%E5%A5%97%E8%AF%95%E9%A2%98%E3%80%90%E5%8F%AF%E5%A4%8D%E5%88%B6%E5%8F%AF%E6%90%9C%E7%B4%A2%EF%BC%8C%E6%89%93%E5%8D%B0%E9%A6%96%E9%80%89%E3%80%91.pdf"
+    },
+    {
+      "path": "六级真题/2016.12/真题PDF/2016.12六级第2套试题【可复制可搜索，打印首选】.pdf",
+      "aliases": [],
+      "sha": "aa560336de50f7363988da643f7693c37b9906cc",
+      "size": 8010233,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98/2016.12/%E7%9C%9F%E9%A2%98PDF/2016.12%E5%85%AD%E7%BA%A7%E7%AC%AC2%E5%A5%97%E8%AF%95%E9%A2%98%E3%80%90%E5%8F%AF%E5%A4%8D%E5%88%B6%E5%8F%AF%E6%90%9C%E7%B4%A2%EF%BC%8C%E6%89%93%E5%8D%B0%E9%A6%96%E9%80%89%E3%80%91.pdf"
+    },
+    {
+      "path": "六级真题/2016.12/真题PDF/2016.12六级第3套试题【可复制可搜索，打印首选】.pdf",
+      "aliases": [],
+      "sha": "197b468e018c1c354d193c6f17868a90b794fb6a",
+      "size": 6326687,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98/2016.12/%E7%9C%9F%E9%A2%98PDF/2016.12%E5%85%AD%E7%BA%A7%E7%AC%AC3%E5%A5%97%E8%AF%95%E9%A2%98%E3%80%90%E5%8F%AF%E5%A4%8D%E5%88%B6%E5%8F%AF%E6%90%9C%E7%B4%A2%EF%BC%8C%E6%89%93%E5%8D%B0%E9%A6%96%E9%80%89%E3%80%91.pdf"
+    },
+    {
+      "path": "六级真题/2016.12/真题Word/2016年12月六级真题（第1套）.docx",
+      "aliases": [],
+      "sha": "2949c2dce327579132eae8ffe48ad0b3fc1a1c1f",
+      "size": 44174,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98/2016.12/%E7%9C%9F%E9%A2%98Word/2016%E5%B9%B412%E6%9C%88%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98%EF%BC%88%E7%AC%AC1%E5%A5%97%EF%BC%89.docx"
+    },
+    {
+      "path": "六级真题/2016.12/真题Word/2016年12月六级真题（第2套）.docx",
+      "aliases": [],
+      "sha": "04f0e5062cb6fa9fb49f49d859af5b08ed8e09be",
+      "size": 41524,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98/2016.12/%E7%9C%9F%E9%A2%98Word/2016%E5%B9%B412%E6%9C%88%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98%EF%BC%88%E7%AC%AC2%E5%A5%97%EF%BC%89.docx"
+    },
+    {
+      "path": "六级真题/2016.12/真题Word/2016年12月六级真题（第3套）.docx",
+      "aliases": [],
+      "sha": "703a4f5c4a79a7d92c7a8ead0a07af312483a5ef",
+      "size": 37217,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98/2016.12/%E7%9C%9F%E9%A2%98Word/2016%E5%B9%B412%E6%9C%88%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98%EF%BC%88%E7%AC%AC3%E5%A5%97%EF%BC%89.docx"
+    },
+    {
+      "path": "六级真题/2016.12/答案解析/2016年12月六级（第1套）答案及解析.pdf",
+      "aliases": [],
+      "sha": "1a95c51f72c4f3bbe882f256ed1cdc707468f2a8",
+      "size": 2278265,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98/2016.12/%E7%AD%94%E6%A1%88%E8%A7%A3%E6%9E%90/2016%E5%B9%B412%E6%9C%88%E5%85%AD%E7%BA%A7%EF%BC%88%E7%AC%AC1%E5%A5%97%EF%BC%89%E7%AD%94%E6%A1%88%E5%8F%8A%E8%A7%A3%E6%9E%90.pdf"
+    },
+    {
+      "path": "六级真题/2016.12/答案解析/2016年12月六级（第2套）答案及解析.pdf",
+      "aliases": [],
+      "sha": "5b696f7094f63953f4bf0e7a089f63e12367f9e2",
+      "size": 3857830,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98/2016.12/%E7%AD%94%E6%A1%88%E8%A7%A3%E6%9E%90/2016%E5%B9%B412%E6%9C%88%E5%85%AD%E7%BA%A7%EF%BC%88%E7%AC%AC2%E5%A5%97%EF%BC%89%E7%AD%94%E6%A1%88%E5%8F%8A%E8%A7%A3%E6%9E%90.pdf"
+    },
+    {
+      "path": "六级真题/2016.12/答案解析/2016年12月六级（第3套）答案及解析 .pdf",
+      "aliases": [],
+      "sha": "fbac85092665348a28d1332ffe7c2810f13eceb2",
+      "size": 2392832,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98/2016.12/%E7%AD%94%E6%A1%88%E8%A7%A3%E6%9E%90/2016%E5%B9%B412%E6%9C%88%E5%85%AD%E7%BA%A7%EF%BC%88%E7%AC%AC3%E5%A5%97%EF%BC%89%E7%AD%94%E6%A1%88%E5%8F%8A%E8%A7%A3%E6%9E%90%20.pdf"
+    },
+    {
+      "path": "六级真题/2017.06/真题PDF/2017.06六级真题第1套【可复制可搜索，打印首选】.pdf",
+      "aliases": [],
+      "sha": "36a4ec99587b3efb1b0097af3e51b38f54559615",
+      "size": 3749619,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98/2017.06/%E7%9C%9F%E9%A2%98PDF/2017.06%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98%E7%AC%AC1%E5%A5%97%E3%80%90%E5%8F%AF%E5%A4%8D%E5%88%B6%E5%8F%AF%E6%90%9C%E7%B4%A2%EF%BC%8C%E6%89%93%E5%8D%B0%E9%A6%96%E9%80%89%E3%80%91.pdf"
+    },
+    {
+      "path": "六级真题/2017.06/真题PDF/2017.06六级真题第2套【可复制可搜索，打印首选】.pdf",
+      "aliases": [],
+      "sha": "8d5c73de7db623e0099ee77e1029d0027040b73a",
+      "size": 3283348,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98/2017.06/%E7%9C%9F%E9%A2%98PDF/2017.06%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98%E7%AC%AC2%E5%A5%97%E3%80%90%E5%8F%AF%E5%A4%8D%E5%88%B6%E5%8F%AF%E6%90%9C%E7%B4%A2%EF%BC%8C%E6%89%93%E5%8D%B0%E9%A6%96%E9%80%89%E3%80%91.pdf"
+    },
+    {
+      "path": "六级真题/2017.06/真题PDF/2017.06六级真题第3套【可复制可搜索，打印首选】.pdf",
+      "aliases": [],
+      "sha": "df6c6ae1f625c8667779925c1ffee6115d76aa7b",
+      "size": 3265635,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98/2017.06/%E7%9C%9F%E9%A2%98PDF/2017.06%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98%E7%AC%AC3%E5%A5%97%E3%80%90%E5%8F%AF%E5%A4%8D%E5%88%B6%E5%8F%AF%E6%90%9C%E7%B4%A2%EF%BC%8C%E6%89%93%E5%8D%B0%E9%A6%96%E9%80%89%E3%80%91.pdf"
+    },
+    {
+      "path": "六级真题/2017.06/真题Word/2017年06月六级真题（第1套）.docx",
+      "aliases": [],
+      "sha": "59acda484c37a9d60f6d21bfe78d451412dee340",
+      "size": 42594,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98/2017.06/%E7%9C%9F%E9%A2%98Word/2017%E5%B9%B406%E6%9C%88%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98%EF%BC%88%E7%AC%AC1%E5%A5%97%EF%BC%89.docx"
+    },
+    {
+      "path": "六级真题/2017.06/真题Word/2017年06月六级真题（第2套）.docx",
+      "aliases": [],
+      "sha": "7d3121a2fcbe693577f5157d2a8577dbd05690a8",
+      "size": 41775,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98/2017.06/%E7%9C%9F%E9%A2%98Word/2017%E5%B9%B406%E6%9C%88%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98%EF%BC%88%E7%AC%AC2%E5%A5%97%EF%BC%89.docx"
+    },
+    {
+      "path": "六级真题/2017.06/真题Word/2017年06月六级真题（第3套）.docx",
+      "aliases": [],
+      "sha": "382a38699f1b16c12e92f9991d2a61e4f57a7a49",
+      "size": 38574,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98/2017.06/%E7%9C%9F%E9%A2%98Word/2017%E5%B9%B406%E6%9C%88%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98%EF%BC%88%E7%AC%AC3%E5%A5%97%EF%BC%89.docx"
+    },
+    {
+      "path": "六级真题/2017.06/答案解析/2017.06英语六级考试第1套解析.pdf",
+      "aliases": [],
+      "sha": "15705b4a73eb63c929273627db453553aea128d8",
+      "size": 4006115,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98/2017.06/%E7%AD%94%E6%A1%88%E8%A7%A3%E6%9E%90/2017.06%E8%8B%B1%E8%AF%AD%E5%85%AD%E7%BA%A7%E8%80%83%E8%AF%95%E7%AC%AC1%E5%A5%97%E8%A7%A3%E6%9E%90.pdf"
+    },
+    {
+      "path": "六级真题/2017.06/答案解析/2017.06英语六级考试第2套解析.pdf",
+      "aliases": [],
+      "sha": "857eec10b8d61d7746b677b76b491fffea2fe34a",
+      "size": 3297695,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98/2017.06/%E7%AD%94%E6%A1%88%E8%A7%A3%E6%9E%90/2017.06%E8%8B%B1%E8%AF%AD%E5%85%AD%E7%BA%A7%E8%80%83%E8%AF%95%E7%AC%AC2%E5%A5%97%E8%A7%A3%E6%9E%90.pdf"
+    },
+    {
+      "path": "六级真题/2017.06/答案解析/2017.06英语六级考试第3套解析.pdf",
+      "aliases": [],
+      "sha": "10a99dcddcc9f6122c3b9a55cb70a0250bab152a",
+      "size": 3529935,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98/2017.06/%E7%AD%94%E6%A1%88%E8%A7%A3%E6%9E%90/2017.06%E8%8B%B1%E8%AF%AD%E5%85%AD%E7%BA%A7%E8%80%83%E8%AF%95%E7%AC%AC3%E5%A5%97%E8%A7%A3%E6%9E%90.pdf"
+    },
+    {
+      "path": "六级真题/2017.12/真题PDF/2017.12六级真题第1套【可复制可搜索，打印首选】.pdf",
+      "aliases": [],
+      "sha": "77aec426ff2fe8692cd31ebf62d530721cbe954e",
+      "size": 4083937,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98/2017.12/%E7%9C%9F%E9%A2%98PDF/2017.12%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98%E7%AC%AC1%E5%A5%97%E3%80%90%E5%8F%AF%E5%A4%8D%E5%88%B6%E5%8F%AF%E6%90%9C%E7%B4%A2%EF%BC%8C%E6%89%93%E5%8D%B0%E9%A6%96%E9%80%89%E3%80%91.pdf"
+    },
+    {
+      "path": "六级真题/2017.12/真题PDF/2017.12六级真题第2套【可复制可搜索，打印首选】.pdf",
+      "aliases": [],
+      "sha": "d26dee1ab28604296f4a4b0586d361bb70a1e34e",
+      "size": 3950614,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98/2017.12/%E7%9C%9F%E9%A2%98PDF/2017.12%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98%E7%AC%AC2%E5%A5%97%E3%80%90%E5%8F%AF%E5%A4%8D%E5%88%B6%E5%8F%AF%E6%90%9C%E7%B4%A2%EF%BC%8C%E6%89%93%E5%8D%B0%E9%A6%96%E9%80%89%E3%80%91.pdf"
+    },
+    {
+      "path": "六级真题/2017.12/真题PDF/2017.12六级真题第3套【可复制可搜索，打印首选】.pdf",
+      "aliases": [],
+      "sha": "43649d43071dca710e4e3a82c5e5b9429c7dc103",
+      "size": 902919,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98/2017.12/%E7%9C%9F%E9%A2%98PDF/2017.12%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98%E7%AC%AC3%E5%A5%97%E3%80%90%E5%8F%AF%E5%A4%8D%E5%88%B6%E5%8F%AF%E6%90%9C%E7%B4%A2%EF%BC%8C%E6%89%93%E5%8D%B0%E9%A6%96%E9%80%89%E3%80%91.pdf"
+    },
+    {
+      "path": "六级真题/2017.12/真题Word/2017年12月六级真题（第1套）.docx",
+      "aliases": [],
+      "sha": "e20d4f90219345c0dd620529378ff06f321e42f7",
+      "size": 46360,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98/2017.12/%E7%9C%9F%E9%A2%98Word/2017%E5%B9%B412%E6%9C%88%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98%EF%BC%88%E7%AC%AC1%E5%A5%97%EF%BC%89.docx"
+    },
+    {
+      "path": "六级真题/2017.12/真题Word/2017年12月六级真题（第2套）.docx",
+      "aliases": [],
+      "sha": "ad48b20c978195334013d8c1ba27dc619217729e",
+      "size": 43930,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98/2017.12/%E7%9C%9F%E9%A2%98Word/2017%E5%B9%B412%E6%9C%88%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98%EF%BC%88%E7%AC%AC2%E5%A5%97%EF%BC%89.docx"
+    },
+    {
+      "path": "六级真题/2017.12/真题Word/2017年12月六级真题（第3套）.docx",
+      "aliases": [],
+      "sha": "a638aa8ee28c5895e4450e6fb55bd4d75df30396",
+      "size": 38234,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98/2017.12/%E7%9C%9F%E9%A2%98Word/2017%E5%B9%B412%E6%9C%88%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98%EF%BC%88%E7%AC%AC3%E5%A5%97%EF%BC%89.docx"
+    },
+    {
+      "path": "六级真题/2017.12/答案解析/2017.12英语六级考试第1套解析.pdf",
+      "aliases": [],
+      "sha": "72061f0e4006eb8ba98b5682af7f8cb7b6c6cfff",
+      "size": 4572383,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98/2017.12/%E7%AD%94%E6%A1%88%E8%A7%A3%E6%9E%90/2017.12%E8%8B%B1%E8%AF%AD%E5%85%AD%E7%BA%A7%E8%80%83%E8%AF%95%E7%AC%AC1%E5%A5%97%E8%A7%A3%E6%9E%90.pdf"
+    },
+    {
+      "path": "六级真题/2017.12/答案解析/2017.12英语六级考试第2套解析.pdf",
+      "aliases": [],
+      "sha": "55efdf3b483db0da6abbd7cdb9815609e84e56e3",
+      "size": 5159657,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98/2017.12/%E7%AD%94%E6%A1%88%E8%A7%A3%E6%9E%90/2017.12%E8%8B%B1%E8%AF%AD%E5%85%AD%E7%BA%A7%E8%80%83%E8%AF%95%E7%AC%AC2%E5%A5%97%E8%A7%A3%E6%9E%90.pdf"
+    },
+    {
+      "path": "六级真题/2017.12/答案解析/2017.12英语六级考试第3套解析.pdf",
+      "aliases": [],
+      "sha": "aa7b0cbed40e6c0604f57ff7265747f832af7a1b",
+      "size": 3949536,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98/2017.12/%E7%AD%94%E6%A1%88%E8%A7%A3%E6%9E%90/2017.12%E8%8B%B1%E8%AF%AD%E5%85%AD%E7%BA%A7%E8%80%83%E8%AF%95%E7%AC%AC3%E5%A5%97%E8%A7%A3%E6%9E%90.pdf"
+    },
+    {
+      "path": "六级真题/2018.06/真题PDF/2018.06六级真题第1套.pdf",
+      "aliases": [],
+      "sha": "c2021f2947d5bd9995d8f4714fa060d84add0012",
+      "size": 326344,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98/2018.06/%E7%9C%9F%E9%A2%98PDF/2018.06%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98%E7%AC%AC1%E5%A5%97.pdf"
+    },
+    {
+      "path": "六级真题/2018.06/真题PDF/2018.06六级真题第2套.pdf",
+      "aliases": [],
+      "sha": "2577cde304ba8f4796d1c6d02061335a33153621",
+      "size": 300190,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98/2018.06/%E7%9C%9F%E9%A2%98PDF/2018.06%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98%E7%AC%AC2%E5%A5%97.pdf"
+    },
+    {
+      "path": "六级真题/2018.06/真题PDF/2018.06六级真题第3套.pdf",
+      "aliases": [],
+      "sha": "3fba8c8d3e2ba1eba4f3be9945a7d92c8da94feb",
+      "size": 2201732,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98/2018.06/%E7%9C%9F%E9%A2%98PDF/2018.06%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98%E7%AC%AC3%E5%A5%97.pdf"
+    },
+    {
+      "path": "六级真题/2018.06/真题Word/2018.06真题第1套.doc",
+      "aliases": [],
+      "sha": "0a7285df4f9553a3f2daa0c2e3d35340757fff73",
+      "size": 113202,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98/2018.06/%E7%9C%9F%E9%A2%98Word/2018.06%E7%9C%9F%E9%A2%98%E7%AC%AC1%E5%A5%97.doc"
+    },
+    {
+      "path": "六级真题/2018.06/真题Word/2018.06真题第2套.docx",
+      "aliases": [],
+      "sha": "c2fea8e98cc5bdbd65ba13b6b3f3c2375a830776",
+      "size": 58554,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98/2018.06/%E7%9C%9F%E9%A2%98Word/2018.06%E7%9C%9F%E9%A2%98%E7%AC%AC2%E5%A5%97.docx"
+    },
+    {
+      "path": "六级真题/2018.06/真题Word/2018.06真题第3套.docx",
+      "aliases": [],
+      "sha": "ed105c0f158cb06d6c954de0a4f9fa3f4b9be635",
+      "size": 49919,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98/2018.06/%E7%9C%9F%E9%A2%98Word/2018.06%E7%9C%9F%E9%A2%98%E7%AC%AC3%E5%A5%97.docx"
+    },
+    {
+      "path": "六级真题/2018.06/答案解析/2018年6月英语六级真题答案解析（卷一）.pdf",
+      "aliases": [],
+      "sha": "27f1302f1aee6d04f4caff21d945e63a3349480b",
+      "size": 601754,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98/2018.06/%E7%AD%94%E6%A1%88%E8%A7%A3%E6%9E%90/2018%E5%B9%B46%E6%9C%88%E8%8B%B1%E8%AF%AD%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98%E7%AD%94%E6%A1%88%E8%A7%A3%E6%9E%90%EF%BC%88%E5%8D%B7%E4%B8%80%EF%BC%89.pdf"
+    },
+    {
+      "path": "六级真题/2018.06/答案解析/2018年6月英语六级真题答案解析（卷三）.pdf",
+      "aliases": [],
+      "sha": "c01d406fec70f95f202d78ef58318c8cc37e5f75",
+      "size": 570814,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98/2018.06/%E7%AD%94%E6%A1%88%E8%A7%A3%E6%9E%90/2018%E5%B9%B46%E6%9C%88%E8%8B%B1%E8%AF%AD%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98%E7%AD%94%E6%A1%88%E8%A7%A3%E6%9E%90%EF%BC%88%E5%8D%B7%E4%B8%89%EF%BC%89.pdf"
+    },
+    {
+      "path": "六级真题/2018.06/答案解析/2018年6月英语六级真题答案解析（卷二）.pdf",
+      "aliases": [],
+      "sha": "20e37b4e3b3bd1d38081819f56ea77205f7fd498",
+      "size": 737422,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98/2018.06/%E7%AD%94%E6%A1%88%E8%A7%A3%E6%9E%90/2018%E5%B9%B46%E6%9C%88%E8%8B%B1%E8%AF%AD%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98%E7%AD%94%E6%A1%88%E8%A7%A3%E6%9E%90%EF%BC%88%E5%8D%B7%E4%BA%8C%EF%BC%89.pdf"
+    },
+    {
+      "path": "六级真题/2018.12/真题PDF/2018.12六级真题第1套.pdf",
+      "aliases": [],
+      "sha": "6dd18b9a0898cf1be53f6d1673f594ceda1383be",
+      "size": 197471,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98/2018.12/%E7%9C%9F%E9%A2%98PDF/2018.12%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98%E7%AC%AC1%E5%A5%97.pdf"
+    },
+    {
+      "path": "六级真题/2018.12/真题PDF/2018.12六级真题第2套.pdf",
+      "aliases": [],
+      "sha": "23a36ee69803af309d947da8ac90817350f740d9",
+      "size": 474131,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98/2018.12/%E7%9C%9F%E9%A2%98PDF/2018.12%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98%E7%AC%AC2%E5%A5%97.pdf"
+    },
+    {
+      "path": "六级真题/2018.12/真题PDF/2018.12六级真题第3套.pdf",
+      "aliases": [],
+      "sha": "449dc3d65f9de0154eda52311b96c18ea32d6f88",
+      "size": 277746,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98/2018.12/%E7%9C%9F%E9%A2%98PDF/2018.12%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98%E7%AC%AC3%E5%A5%97.pdf"
+    },
+    {
+      "path": "六级真题/2018.12/真题Word/2018年12月6级真题第一套.doc",
+      "aliases": [],
+      "sha": "1a107c4a9fbcc21bcaff0ad3c937c9413c4d0cbe",
+      "size": 115712,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98/2018.12/%E7%9C%9F%E9%A2%98Word/2018%E5%B9%B412%E6%9C%886%E7%BA%A7%E7%9C%9F%E9%A2%98%E7%AC%AC%E4%B8%80%E5%A5%97.doc"
+    },
+    {
+      "path": "六级真题/2018.12/真题Word/2018年12月6级真题第三套.doc",
+      "aliases": [],
+      "sha": "46d0c526c0dff620367f62bbad967eac66b0e572",
+      "size": 81408,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98/2018.12/%E7%9C%9F%E9%A2%98Word/2018%E5%B9%B412%E6%9C%886%E7%BA%A7%E7%9C%9F%E9%A2%98%E7%AC%AC%E4%B8%89%E5%A5%97.doc"
+    },
+    {
+      "path": "六级真题/2018.12/真题Word/2018年12月6级真题第二套.doc",
+      "aliases": [],
+      "sha": "2e680ef27975ece0dff94aeacbd65c5205361bbe",
+      "size": 82432,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98/2018.12/%E7%9C%9F%E9%A2%98Word/2018%E5%B9%B412%E6%9C%886%E7%BA%A7%E7%9C%9F%E9%A2%98%E7%AC%AC%E4%BA%8C%E5%A5%97.doc"
+    },
+    {
+      "path": "六级真题/2018.12/答案解析/2018年12月6级答案解析第一套.pdf",
+      "aliases": [],
+      "sha": "644806d041f15914f25dbb199ec1e8fc9719121c",
+      "size": 11032479,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98/2018.12/%E7%AD%94%E6%A1%88%E8%A7%A3%E6%9E%90/2018%E5%B9%B412%E6%9C%886%E7%BA%A7%E7%AD%94%E6%A1%88%E8%A7%A3%E6%9E%90%E7%AC%AC%E4%B8%80%E5%A5%97.pdf"
+    },
+    {
+      "path": "六级真题/2018.12/答案解析/2018年12月6级答案解析第三套.pdf",
+      "aliases": [],
+      "sha": "ab0b5c6c9ec4fa61894179af80b99475617d7f73",
+      "size": 8045091,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98/2018.12/%E7%AD%94%E6%A1%88%E8%A7%A3%E6%9E%90/2018%E5%B9%B412%E6%9C%886%E7%BA%A7%E7%AD%94%E6%A1%88%E8%A7%A3%E6%9E%90%E7%AC%AC%E4%B8%89%E5%A5%97.pdf"
+    },
+    {
+      "path": "六级真题/2018.12/答案解析/2018年12月6级答案解析第二套.pdf",
+      "aliases": [],
+      "sha": "bf9e4287333da5e165e91ca881484919a824abda",
+      "size": 12034600,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98/2018.12/%E7%AD%94%E6%A1%88%E8%A7%A3%E6%9E%90/2018%E5%B9%B412%E6%9C%886%E7%BA%A7%E7%AD%94%E6%A1%88%E8%A7%A3%E6%9E%90%E7%AC%AC%E4%BA%8C%E5%A5%97.pdf"
+    },
+    {
+      "path": "六级真题/2019.06/真题PDF/2019.06六级真题第1套【可复制可搜索，打印首选】.pdf",
+      "aliases": [],
+      "sha": "a6d96078e046dfcf86016c57e1cea97db786b065",
+      "size": 3580091,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98/2019.06/%E7%9C%9F%E9%A2%98PDF/2019.06%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98%E7%AC%AC1%E5%A5%97%E3%80%90%E5%8F%AF%E5%A4%8D%E5%88%B6%E5%8F%AF%E6%90%9C%E7%B4%A2%EF%BC%8C%E6%89%93%E5%8D%B0%E9%A6%96%E9%80%89%E3%80%91.pdf"
+    },
+    {
+      "path": "六级真题/2019.06/真题PDF/2019.06六级真题第2套【可复制可搜索，打印首选】.pdf",
+      "aliases": [],
+      "sha": "9dae7b12a453d2c79008ccbee3e5e72c1b96ad1b",
+      "size": 3833293,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98/2019.06/%E7%9C%9F%E9%A2%98PDF/2019.06%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98%E7%AC%AC2%E5%A5%97%E3%80%90%E5%8F%AF%E5%A4%8D%E5%88%B6%E5%8F%AF%E6%90%9C%E7%B4%A2%EF%BC%8C%E6%89%93%E5%8D%B0%E9%A6%96%E9%80%89%E3%80%91.pdf"
+    },
+    {
+      "path": "六级真题/2019.06/真题PDF/2019.06六级真题第3套【可复制可搜索，打印首选】.pdf",
+      "aliases": [],
+      "sha": "c61623b0b55727d030a0c32aa45dc27452d62122",
+      "size": 3216145,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98/2019.06/%E7%9C%9F%E9%A2%98PDF/2019.06%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98%E7%AC%AC3%E5%A5%97%E3%80%90%E5%8F%AF%E5%A4%8D%E5%88%B6%E5%8F%AF%E6%90%9C%E7%B4%A2%EF%BC%8C%E6%89%93%E5%8D%B0%E9%A6%96%E9%80%89%E3%80%91.pdf"
+    },
+    {
+      "path": "六级真题/2019.06/真题Word/2019年06月六级真题（第1套）.docx",
+      "aliases": [],
+      "sha": "c7400fc1379ef619a3126838cc766ab2203b0dc9",
+      "size": 59164,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98/2019.06/%E7%9C%9F%E9%A2%98Word/2019%E5%B9%B406%E6%9C%88%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98%EF%BC%88%E7%AC%AC1%E5%A5%97%EF%BC%89.docx"
+    },
+    {
+      "path": "六级真题/2019.06/真题Word/2019年06月六级真题（第2套）.docx",
+      "aliases": [],
+      "sha": "55a4886704ec5e1a4411be7faa7d8746ee462fd4",
+      "size": 57261,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98/2019.06/%E7%9C%9F%E9%A2%98Word/2019%E5%B9%B406%E6%9C%88%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98%EF%BC%88%E7%AC%AC2%E5%A5%97%EF%BC%89.docx"
+    },
+    {
+      "path": "六级真题/2019.06/真题Word/2019年06月六级真题（第3套）.docx",
+      "aliases": [],
+      "sha": "2d43b5dcf9d012627235d4e55138b9663e66f748",
+      "size": 52800,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98/2019.06/%E7%9C%9F%E9%A2%98Word/2019%E5%B9%B406%E6%9C%88%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98%EF%BC%88%E7%AC%AC3%E5%A5%97%EF%BC%89.docx"
+    },
+    {
+      "path": "六级真题/2019.06/答案解析/2019年06月真题解析第1套.pdf",
+      "aliases": [],
+      "sha": "3adbabc3f98eb6eeebe0fd105f101923aa454829",
+      "size": 21483047,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98/2019.06/%E7%AD%94%E6%A1%88%E8%A7%A3%E6%9E%90/2019%E5%B9%B406%E6%9C%88%E7%9C%9F%E9%A2%98%E8%A7%A3%E6%9E%90%E7%AC%AC1%E5%A5%97.pdf"
+    },
+    {
+      "path": "六级真题/2019.06/答案解析/2019年06月真题解析第2套.pdf",
+      "aliases": [],
+      "sha": "e5b2e69e726457db0e506cc9b42ae6a1e44b65c2",
+      "size": 19974846,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98/2019.06/%E7%AD%94%E6%A1%88%E8%A7%A3%E6%9E%90/2019%E5%B9%B406%E6%9C%88%E7%9C%9F%E9%A2%98%E8%A7%A3%E6%9E%90%E7%AC%AC2%E5%A5%97.pdf"
+    },
+    {
+      "path": "六级真题/2019.06/答案解析/2019年06月真题解析第3套.pdf",
+      "aliases": [],
+      "sha": "09d59f8d9726ad309d00e80d284a820b7014ea03",
+      "size": 12808748,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98/2019.06/%E7%AD%94%E6%A1%88%E8%A7%A3%E6%9E%90/2019%E5%B9%B406%E6%9C%88%E7%9C%9F%E9%A2%98%E8%A7%A3%E6%9E%90%E7%AC%AC3%E5%A5%97.pdf"
+    },
+    {
+      "path": "六级真题/2019.12/真题PDF/2019.12六级真题第1套.pdf",
+      "aliases": [],
+      "sha": "0e72e0148a572fb7e910a1715b1ee1a89bacfc5d",
+      "size": 3126845,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98/2019.12/%E7%9C%9F%E9%A2%98PDF/2019.12%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98%E7%AC%AC1%E5%A5%97.pdf"
+    },
+    {
+      "path": "六级真题/2019.12/真题PDF/2019.12六级真题第2套.pdf",
+      "aliases": [],
+      "sha": "252c0f97fcd282ecf3dc7ad2be1e2aaec5f9a46f",
+      "size": 2681128,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98/2019.12/%E7%9C%9F%E9%A2%98PDF/2019.12%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98%E7%AC%AC2%E5%A5%97.pdf"
+    },
+    {
+      "path": "六级真题/2019.12/真题PDF/2019.12六级真题第3套.pdf",
+      "aliases": [],
+      "sha": "25c8065a4093efaad3b0480b91415bc740bb795d",
+      "size": 3805325,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98/2019.12/%E7%9C%9F%E9%A2%98PDF/2019.12%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98%E7%AC%AC3%E5%A5%97.pdf"
+    },
+    {
+      "path": "六级真题/2019.12/真题Word/2019年12月六级真题（第1套）.docx",
+      "aliases": [],
+      "sha": "4e59cc52b31aef9d91ed890500f457631ae4359e",
+      "size": 56657,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98/2019.12/%E7%9C%9F%E9%A2%98Word/2019%E5%B9%B412%E6%9C%88%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98%EF%BC%88%E7%AC%AC1%E5%A5%97%EF%BC%89.docx"
+    },
+    {
+      "path": "六级真题/2019.12/真题Word/2019年12月六级真题（第2套）.docx",
+      "aliases": [],
+      "sha": "0f1540ff539744e48236471137db5b85f4964d37",
+      "size": 57329,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98/2019.12/%E7%9C%9F%E9%A2%98Word/2019%E5%B9%B412%E6%9C%88%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98%EF%BC%88%E7%AC%AC2%E5%A5%97%EF%BC%89.docx"
+    },
+    {
+      "path": "六级真题/2019.12/真题Word/2019年12月六级真题（第3套）.docx",
+      "aliases": [],
+      "sha": "90e6b661a2a33daf257ccb57897519433d2c4e86",
+      "size": 48419,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98/2019.12/%E7%9C%9F%E9%A2%98Word/2019%E5%B9%B412%E6%9C%88%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98%EF%BC%88%E7%AC%AC3%E5%A5%97%EF%BC%89.docx"
+    },
+    {
+      "path": "六级真题/2019.12/答案解析/2019.12英语六级考试解析第1套.pdf",
+      "aliases": [],
+      "sha": "eac4c5ee0956f0c8361a7099963267f68a841a4f",
+      "size": 965228,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98/2019.12/%E7%AD%94%E6%A1%88%E8%A7%A3%E6%9E%90/2019.12%E8%8B%B1%E8%AF%AD%E5%85%AD%E7%BA%A7%E8%80%83%E8%AF%95%E8%A7%A3%E6%9E%90%E7%AC%AC1%E5%A5%97.pdf"
+    },
+    {
+      "path": "六级真题/2019.12/答案解析/2019.12英语六级考试解析第2套.pdf",
+      "aliases": [],
+      "sha": "8590738baa36a64b91e534091ad25c18b11315d7",
+      "size": 895039,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98/2019.12/%E7%AD%94%E6%A1%88%E8%A7%A3%E6%9E%90/2019.12%E8%8B%B1%E8%AF%AD%E5%85%AD%E7%BA%A7%E8%80%83%E8%AF%95%E8%A7%A3%E6%9E%90%E7%AC%AC2%E5%A5%97.pdf"
+    },
+    {
+      "path": "六级真题/2019.12/答案解析/2019.12英语六级考试解析第3套.pdf",
+      "aliases": [],
+      "sha": "3dd7321bf44776265eea5de7d088bfae0a539274",
+      "size": 787361,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98/2019.12/%E7%AD%94%E6%A1%88%E8%A7%A3%E6%9E%90/2019.12%E8%8B%B1%E8%AF%AD%E5%85%AD%E7%BA%A7%E8%80%83%E8%AF%95%E8%A7%A3%E6%9E%90%E7%AC%AC3%E5%A5%97.pdf"
+    },
+    {
+      "path": "六级真题/2020.07/真题PDF/2020.07六级真题全1套【可复制可搜索，打印首选】.pdf",
+      "aliases": [],
+      "sha": "08659cf736420dd7fe6f32d28490728b177c95f0",
+      "size": 480419,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98/2020.07/%E7%9C%9F%E9%A2%98PDF/2020.07%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98%E5%85%A81%E5%A5%97%E3%80%90%E5%8F%AF%E5%A4%8D%E5%88%B6%E5%8F%AF%E6%90%9C%E7%B4%A2%EF%BC%8C%E6%89%93%E5%8D%B0%E9%A6%96%E9%80%89%E3%80%91.pdf"
+    },
+    {
+      "path": "六级真题/2020.07/真题Word/2020年07月六级真题（全1套）.docx",
+      "aliases": [],
+      "sha": "977150274862ec0d4bc153eafcd137ab16e98fc7",
+      "size": 54233,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98/2020.07/%E7%9C%9F%E9%A2%98Word/2020%E5%B9%B407%E6%9C%88%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98%EF%BC%88%E5%85%A81%E5%A5%97%EF%BC%89.docx"
+    },
+    {
+      "path": "六级真题/2020.07/答案解析/2020.07英语六级考试全1套解析.pdf",
+      "aliases": [],
+      "sha": "ebce467ef5785db51a06053f183c63d39f12883d",
+      "size": 30826819,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98/2020.07/%E7%AD%94%E6%A1%88%E8%A7%A3%E6%9E%90/2020.07%E8%8B%B1%E8%AF%AD%E5%85%AD%E7%BA%A7%E8%80%83%E8%AF%95%E5%85%A81%E5%A5%97%E8%A7%A3%E6%9E%90.pdf"
+    },
+    {
+      "path": "六级真题/2020.09/真题PDF/2020.09六级真题第1套【可复制可搜索，打印首选】.pdf",
+      "aliases": [],
+      "sha": "569dca79bc365abfaba433e77ba8bdc572c02523",
+      "size": 3984210,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98/2020.09/%E7%9C%9F%E9%A2%98PDF/2020.09%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98%E7%AC%AC1%E5%A5%97%E3%80%90%E5%8F%AF%E5%A4%8D%E5%88%B6%E5%8F%AF%E6%90%9C%E7%B4%A2%EF%BC%8C%E6%89%93%E5%8D%B0%E9%A6%96%E9%80%89%E3%80%91.pdf"
+    },
+    {
+      "path": "六级真题/2020.09/真题PDF/2020.09六级真题第2、3套【可复制可搜索，打印首选】.pdf",
+      "aliases": [],
+      "sha": "cf3017cf2b870a9e3be840c71e27a9266edb6f63",
+      "size": 2515613,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98/2020.09/%E7%9C%9F%E9%A2%98PDF/2020.09%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98%E7%AC%AC2%E3%80%813%E5%A5%97%E3%80%90%E5%8F%AF%E5%A4%8D%E5%88%B6%E5%8F%AF%E6%90%9C%E7%B4%A2%EF%BC%8C%E6%89%93%E5%8D%B0%E9%A6%96%E9%80%89%E3%80%91.pdf"
+    },
+    {
+      "path": "六级真题/2020.09/真题Word/2020年09月六级真题（第1套）.docx",
+      "aliases": [],
+      "sha": "f443fa280c0c76aaf25eea5f54a5052b02fe8a6d",
+      "size": 57715,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98/2020.09/%E7%9C%9F%E9%A2%98Word/2020%E5%B9%B409%E6%9C%88%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98%EF%BC%88%E7%AC%AC1%E5%A5%97%EF%BC%89.docx"
+    },
+    {
+      "path": "六级真题/2020.09/真题Word/2020年09月六级真题（第2套）.docx",
+      "aliases": [],
+      "sha": "fe4243067611aa811756d7c1e930ae27b8811916",
+      "size": 51669,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98/2020.09/%E7%9C%9F%E9%A2%98Word/2020%E5%B9%B409%E6%9C%88%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98%EF%BC%88%E7%AC%AC2%E5%A5%97%EF%BC%89.docx"
+    },
+    {
+      "path": "六级真题/2020.09/真题Word/2020年09月六级真题（第3套）.docx",
+      "aliases": [],
+      "sha": "098a593f35e008778276c09feec806585758b638",
+      "size": 15466,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98/2020.09/%E7%9C%9F%E9%A2%98Word/2020%E5%B9%B409%E6%9C%88%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98%EF%BC%88%E7%AC%AC3%E5%A5%97%EF%BC%89.docx"
+    },
+    {
+      "path": "六级真题/2020.09/答案解析/2020.09英语六级考试第1套解析.pdf",
+      "aliases": [],
+      "sha": "31bdc3f9232568e59e3e4d98df2a60bbc76cfb01",
+      "size": 32273662,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98/2020.09/%E7%AD%94%E6%A1%88%E8%A7%A3%E6%9E%90/2020.09%E8%8B%B1%E8%AF%AD%E5%85%AD%E7%BA%A7%E8%80%83%E8%AF%95%E7%AC%AC1%E5%A5%97%E8%A7%A3%E6%9E%90.pdf"
+    },
+    {
+      "path": "六级真题/2020.09/答案解析/2020.09英语六级考试第2、3套解析.pdf",
+      "aliases": [],
+      "sha": "e5c0330ba8d93c3b2583b9782df66dec5a4a2153",
+      "size": 19261175,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98/2020.09/%E7%AD%94%E6%A1%88%E8%A7%A3%E6%9E%90/2020.09%E8%8B%B1%E8%AF%AD%E5%85%AD%E7%BA%A7%E8%80%83%E8%AF%95%E7%AC%AC2%E3%80%813%E5%A5%97%E8%A7%A3%E6%9E%90.pdf"
+    },
+    {
+      "path": "六级真题/2020.12/真题PDF/2020.12六级真题第1套【可复制可搜索，打印首选】.pdf",
+      "aliases": [],
+      "sha": "f31474750e09139e544ca14a7da9aa39453b5593",
+      "size": 814240,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98/2020.12/%E7%9C%9F%E9%A2%98PDF/2020.12%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98%E7%AC%AC1%E5%A5%97%E3%80%90%E5%8F%AF%E5%A4%8D%E5%88%B6%E5%8F%AF%E6%90%9C%E7%B4%A2%EF%BC%8C%E6%89%93%E5%8D%B0%E9%A6%96%E9%80%89%E3%80%91.pdf"
+    },
+    {
+      "path": "六级真题/2020.12/真题PDF/2020.12六级真题第2套【可复制可搜索，打印首选】.pdf",
+      "aliases": [],
+      "sha": "ddc44677dbf093ed3bbf160677b161b80216dea9",
+      "size": 805778,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98/2020.12/%E7%9C%9F%E9%A2%98PDF/2020.12%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98%E7%AC%AC2%E5%A5%97%E3%80%90%E5%8F%AF%E5%A4%8D%E5%88%B6%E5%8F%AF%E6%90%9C%E7%B4%A2%EF%BC%8C%E6%89%93%E5%8D%B0%E9%A6%96%E9%80%89%E3%80%91.pdf"
+    },
+    {
+      "path": "六级真题/2020.12/真题PDF/2020.12六级真题第3套【可复制可搜索，打印首选】.pdf",
+      "aliases": [],
+      "sha": "5fe61ed231e9cba5e340d9d28519001a459a10cc",
+      "size": 577691,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98/2020.12/%E7%9C%9F%E9%A2%98PDF/2020.12%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98%E7%AC%AC3%E5%A5%97%E3%80%90%E5%8F%AF%E5%A4%8D%E5%88%B6%E5%8F%AF%E6%90%9C%E7%B4%A2%EF%BC%8C%E6%89%93%E5%8D%B0%E9%A6%96%E9%80%89%E3%80%91.pdf"
+    },
+    {
+      "path": "六级真题/2020.12/真题Word/2020年12月六级真题（第1套）.docx",
+      "aliases": [],
+      "sha": "eaeb92150684ed6367534c9671e597f02625bb06",
+      "size": 47154,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98/2020.12/%E7%9C%9F%E9%A2%98Word/2020%E5%B9%B412%E6%9C%88%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98%EF%BC%88%E7%AC%AC1%E5%A5%97%EF%BC%89.docx"
+    },
+    {
+      "path": "六级真题/2020.12/真题Word/2020年12月六级真题（第2套）.docx",
+      "aliases": [],
+      "sha": "c8950470dc952e3bd603084f73cc264fe9e48c34",
+      "size": 49058,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98/2020.12/%E7%9C%9F%E9%A2%98Word/2020%E5%B9%B412%E6%9C%88%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98%EF%BC%88%E7%AC%AC2%E5%A5%97%EF%BC%89.docx"
+    },
+    {
+      "path": "六级真题/2020.12/真题Word/2020年12月六级真题（第3套）.docx",
+      "aliases": [],
+      "sha": "874dfe1b26f963fb3e44f6a40651d905a2ea2cdc",
+      "size": 41268,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98/2020.12/%E7%9C%9F%E9%A2%98Word/2020%E5%B9%B412%E6%9C%88%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98%EF%BC%88%E7%AC%AC3%E5%A5%97%EF%BC%89.docx"
+    },
+    {
+      "path": "六级真题/2020.12/答案解析/2020.12英语六级考试第1套解析.pdf",
+      "aliases": [],
+      "sha": "9c9622703e9b12ba8b8d62f4f07b17c0b8c9a9d9",
+      "size": 988417,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98/2020.12/%E7%AD%94%E6%A1%88%E8%A7%A3%E6%9E%90/2020.12%E8%8B%B1%E8%AF%AD%E5%85%AD%E7%BA%A7%E8%80%83%E8%AF%95%E7%AC%AC1%E5%A5%97%E8%A7%A3%E6%9E%90.pdf"
+    },
+    {
+      "path": "六级真题/2020.12/答案解析/2020.12英语六级考试第2套解析.pdf",
+      "aliases": [],
+      "sha": "a54a90af35294e130b095ddce4bf43eadcbfc450",
+      "size": 999891,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98/2020.12/%E7%AD%94%E6%A1%88%E8%A7%A3%E6%9E%90/2020.12%E8%8B%B1%E8%AF%AD%E5%85%AD%E7%BA%A7%E8%80%83%E8%AF%95%E7%AC%AC2%E5%A5%97%E8%A7%A3%E6%9E%90.pdf"
+    },
+    {
+      "path": "六级真题/2020.12/答案解析/2020.12英语六级考试第3套解析.pdf",
+      "aliases": [],
+      "sha": "562ea0823d3cbaf0caadfef89923516c84db4a5a",
+      "size": 790647,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98/2020.12/%E7%AD%94%E6%A1%88%E8%A7%A3%E6%9E%90/2020.12%E8%8B%B1%E8%AF%AD%E5%85%AD%E7%BA%A7%E8%80%83%E8%AF%95%E7%AC%AC3%E5%A5%97%E8%A7%A3%E6%9E%90.pdf"
+    },
+    {
+      "path": "六级真题/2021.06/真题PDF/2021.06六级真题第1套.pdf",
+      "aliases": [],
+      "sha": "6a9c6db07d8fd5451bd0122ab0b50b6480cc3752",
+      "size": 956658,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98/2021.06/%E7%9C%9F%E9%A2%98PDF/2021.06%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98%E7%AC%AC1%E5%A5%97.pdf"
+    },
+    {
+      "path": "六级真题/2021.06/真题PDF/2021.06六级真题第2套.pdf",
+      "aliases": [],
+      "sha": "622c0e9768bce2aa6d4cfbc4388a4e4aa470b1dd",
+      "size": 1094786,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98/2021.06/%E7%9C%9F%E9%A2%98PDF/2021.06%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98%E7%AC%AC2%E5%A5%97.pdf"
+    },
+    {
+      "path": "六级真题/2021.06/真题PDF/2021.06六级真题第3套.pdf",
+      "aliases": [],
+      "sha": "ab5dd9f8bb3b6ad7072c1dbab25139d6f9012734",
+      "size": 976287,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98/2021.06/%E7%9C%9F%E9%A2%98PDF/2021.06%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98%E7%AC%AC3%E5%A5%97.pdf"
+    },
+    {
+      "path": "六级真题/2021.06/真题Word/2021.06六级真题第1套.docx",
+      "aliases": [],
+      "sha": "ec18d861772837ee65092001c51920b8f90371ce",
+      "size": 139515,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98/2021.06/%E7%9C%9F%E9%A2%98Word/2021.06%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98%E7%AC%AC1%E5%A5%97.docx"
+    },
+    {
+      "path": "六级真题/2021.06/真题Word/2021.06六级真题第2套.docx",
+      "aliases": [],
+      "sha": "e8b965a949925fdf53aba959a7eebc71a99822ea",
+      "size": 192223,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98/2021.06/%E7%9C%9F%E9%A2%98Word/2021.06%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98%E7%AC%AC2%E5%A5%97.docx"
+    },
+    {
+      "path": "六级真题/2021.06/真题Word/2021.06六级真题第3套.docx",
+      "aliases": [],
+      "sha": "d1733cefc27cc78069b5f4d724b82d3a30893b51",
+      "size": 116931,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98/2021.06/%E7%9C%9F%E9%A2%98Word/2021.06%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98%E7%AC%AC3%E5%A5%97.docx"
+    },
+    {
+      "path": "六级真题/2021.06/答案解析/2021.06英语六级答案解析第1套.pdf",
+      "aliases": [],
+      "sha": "fca13b0d0e773a9218b57841f6f0c6e775b798be",
+      "size": 5080091,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98/2021.06/%E7%AD%94%E6%A1%88%E8%A7%A3%E6%9E%90/2021.06%E8%8B%B1%E8%AF%AD%E5%85%AD%E7%BA%A7%E7%AD%94%E6%A1%88%E8%A7%A3%E6%9E%90%E7%AC%AC1%E5%A5%97.pdf"
+    },
+    {
+      "path": "六级真题/2021.06/答案解析/2021.06英语六级答案解析第2套.pdf",
+      "aliases": [],
+      "sha": "fdf33b0a5c4fe878b677b8e8bf77acb91c0ad7e6",
+      "size": 5372492,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98/2021.06/%E7%AD%94%E6%A1%88%E8%A7%A3%E6%9E%90/2021.06%E8%8B%B1%E8%AF%AD%E5%85%AD%E7%BA%A7%E7%AD%94%E6%A1%88%E8%A7%A3%E6%9E%90%E7%AC%AC2%E5%A5%97.pdf"
+    },
+    {
+      "path": "六级真题/2021.06/答案解析/2021.06英语六级答案解析第3套.pdf",
+      "aliases": [],
+      "sha": "1d27aaa4ae9c9defb90a2cc200ab426e6380621c",
+      "size": 4327290,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98/2021.06/%E7%AD%94%E6%A1%88%E8%A7%A3%E6%9E%90/2021.06%E8%8B%B1%E8%AF%AD%E5%85%AD%E7%BA%A7%E7%AD%94%E6%A1%88%E8%A7%A3%E6%9E%90%E7%AC%AC3%E5%A5%97.pdf"
+    },
+    {
+      "path": "六级真题/2022.06/真题PDF/2022.06六级真题第1套【可复制可搜索，打印首选】.pdf",
+      "aliases": [],
+      "sha": "3c172c5dcbe50ff20d13e99e35f7d00040be14ec",
+      "size": 33810706,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98/2022.06/%E7%9C%9F%E9%A2%98PDF/2022.06%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98%E7%AC%AC1%E5%A5%97%E3%80%90%E5%8F%AF%E5%A4%8D%E5%88%B6%E5%8F%AF%E6%90%9C%E7%B4%A2%EF%BC%8C%E6%89%93%E5%8D%B0%E9%A6%96%E9%80%89%E3%80%91.pdf"
+    },
+    {
+      "path": "六级真题/2022.06/真题PDF/2022.06六级真题第2套【可复制可搜索，打印首选】.pdf",
+      "aliases": [],
+      "sha": "9e5804a16067ea8def34930fe777ac40162cf27b",
+      "size": 9659758,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98/2022.06/%E7%9C%9F%E9%A2%98PDF/2022.06%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98%E7%AC%AC2%E5%A5%97%E3%80%90%E5%8F%AF%E5%A4%8D%E5%88%B6%E5%8F%AF%E6%90%9C%E7%B4%A2%EF%BC%8C%E6%89%93%E5%8D%B0%E9%A6%96%E9%80%89%E3%80%91.pdf"
+    },
+    {
+      "path": "六级真题/2022.06/真题PDF/2022.06六级真题第3套【可复制可搜索，打印首选】.pdf",
+      "aliases": [],
+      "sha": "da19b1e17a3b2a7b3693d20b7624148624cf3d6a",
+      "size": 1720984,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98/2022.06/%E7%9C%9F%E9%A2%98PDF/2022.06%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98%E7%AC%AC3%E5%A5%97%E3%80%90%E5%8F%AF%E5%A4%8D%E5%88%B6%E5%8F%AF%E6%90%9C%E7%B4%A2%EF%BC%8C%E6%89%93%E5%8D%B0%E9%A6%96%E9%80%89%E3%80%91.pdf"
+    },
+    {
+      "path": "六级真题/2022.06/真题Word/2022年6月英语六级真题 第二套.docx",
+      "aliases": [],
+      "sha": "e11bb10f5cba2bb8301575df848336ce4967e5c7",
+      "size": 30619,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98/2022.06/%E7%9C%9F%E9%A2%98Word/2022%E5%B9%B46%E6%9C%88%E8%8B%B1%E8%AF%AD%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98%20%E7%AC%AC%E4%BA%8C%E5%A5%97.docx"
+    },
+    {
+      "path": "六级真题/2022.06/真题Word/2022年6月英语六级真题第一套.docx",
+      "aliases": [],
+      "sha": "4728cd32cf1d23d1db25e2564b4e025f1bf2e6ee",
+      "size": 38019,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98/2022.06/%E7%9C%9F%E9%A2%98Word/2022%E5%B9%B46%E6%9C%88%E8%8B%B1%E8%AF%AD%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98%E7%AC%AC%E4%B8%80%E5%A5%97.docx"
+    },
+    {
+      "path": "六级真题/2022.06/真题Word/2022年6月英语六级真题第三套.docx",
+      "aliases": [],
+      "sha": "39d08de3338cfa20e6892d7093007c054de458cc",
+      "size": 12517,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98/2022.06/%E7%9C%9F%E9%A2%98Word/2022%E5%B9%B46%E6%9C%88%E8%8B%B1%E8%AF%AD%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98%E7%AC%AC%E4%B8%89%E5%A5%97.docx"
+    },
+    {
+      "path": "六级真题/2022.06/答案解析/2022.06英语六级真题解析第2套 .pdf",
+      "aliases": [],
+      "sha": "45c3157c269d19dce0fddc01d38339f6fbf3fb46",
+      "size": 1806998,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98/2022.06/%E7%AD%94%E6%A1%88%E8%A7%A3%E6%9E%90/2022.06%E8%8B%B1%E8%AF%AD%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98%E8%A7%A3%E6%9E%90%E7%AC%AC2%E5%A5%97%20.pdf"
+    },
+    {
+      "path": "六级真题/2022.06/答案解析/2022.06英语六级真题解析第3套 .pdf",
+      "aliases": [],
+      "sha": "623ba8aa8ee5da5795ee62acf61c496c64435c02",
+      "size": 415925,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98/2022.06/%E7%AD%94%E6%A1%88%E8%A7%A3%E6%9E%90/2022.06%E8%8B%B1%E8%AF%AD%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98%E8%A7%A3%E6%9E%90%E7%AC%AC3%E5%A5%97%20.pdf"
+    },
+    {
+      "path": "六级真题/2022.06/答案解析/2022.06英语六级考试第1套解析.pdf",
+      "aliases": [],
+      "sha": "ee465361ea17667b5796c881927dab3e42772563",
+      "size": 2953639,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98/2022.06/%E7%AD%94%E6%A1%88%E8%A7%A3%E6%9E%90/2022.06%E8%8B%B1%E8%AF%AD%E5%85%AD%E7%BA%A7%E8%80%83%E8%AF%95%E7%AC%AC1%E5%A5%97%E8%A7%A3%E6%9E%90.pdf"
+    },
+    {
+      "path": "六级真题/2022.09/真题PDF/2022年09月六级真题全3套.pdf",
+      "aliases": [],
+      "sha": "c4fe128c6fbf17f35ce07727dfe8d9714ad8014e",
+      "size": 11820903,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98/2022.09/%E7%9C%9F%E9%A2%98PDF/2022%E5%B9%B409%E6%9C%88%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98%E5%85%A83%E5%A5%97.pdf"
+    },
+    {
+      "path": "六级真题/2022.09/答案解析/2022.09英语六级解析全3套.pdf",
+      "aliases": [],
+      "sha": "7302fc96de0a8599879e314c4e5a045b55e16dfe",
+      "size": 5957558,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98/2022.09/%E7%AD%94%E6%A1%88%E8%A7%A3%E6%9E%90/2022.09%E8%8B%B1%E8%AF%AD%E5%85%AD%E7%BA%A7%E8%A7%A3%E6%9E%90%E5%85%A83%E5%A5%97.pdf"
+    },
+    {
+      "path": "六级真题/2022.12/真题PDF/2022.12六级真题第1套.pdf",
+      "aliases": [],
+      "sha": "7dd76e25b9fc835a6ac7dc20b45d89d602b4ab07",
+      "size": 11999480,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98/2022.12/%E7%9C%9F%E9%A2%98PDF/2022.12%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98%E7%AC%AC1%E5%A5%97.pdf"
+    },
+    {
+      "path": "六级真题/2022.12/真题PDF/2022.12六级真题第2套.pdf",
+      "aliases": [],
+      "sha": "ab695fba6516a73dafda38fc9cfd6a92d6342678",
+      "size": 12150927,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98/2022.12/%E7%9C%9F%E9%A2%98PDF/2022.12%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98%E7%AC%AC2%E5%A5%97.pdf"
+    },
+    {
+      "path": "六级真题/2022.12/真题PDF/2022.12六级真题第3套.pdf",
+      "aliases": [],
+      "sha": "bd23ba8720f4b8aad4c05b9727e14ae0826f70c7",
+      "size": 9448186,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98/2022.12/%E7%9C%9F%E9%A2%98PDF/2022.12%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98%E7%AC%AC3%E5%A5%97.pdf"
+    },
+    {
+      "path": "六级真题/2022.12/答案解析/2022.12六级真题第1套答案及详解.pdf",
+      "aliases": [],
+      "sha": "27961cdc32fa8cc3842adbc425bf2fbebfd89cc5",
+      "size": 13272099,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98/2022.12/%E7%AD%94%E6%A1%88%E8%A7%A3%E6%9E%90/2022.12%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98%E7%AC%AC1%E5%A5%97%E7%AD%94%E6%A1%88%E5%8F%8A%E8%AF%A6%E8%A7%A3.pdf"
+    },
+    {
+      "path": "六级真题/2022.12/答案解析/2022.12六级真题第2套答案及详解.pdf",
+      "aliases": [],
+      "sha": "dafde754cc19b198157b53656eb26dbf39a0d00e",
+      "size": 23805386,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98/2022.12/%E7%AD%94%E6%A1%88%E8%A7%A3%E6%9E%90/2022.12%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98%E7%AC%AC2%E5%A5%97%E7%AD%94%E6%A1%88%E5%8F%8A%E8%AF%A6%E8%A7%A3.pdf"
+    },
+    {
+      "path": "六级真题/2022.12/答案解析/2022.12六级真题第3套答案及详解.pdf",
+      "aliases": [],
+      "sha": "2874731ae2cba5bb42baec0e659a3a6eb2c5e5da",
+      "size": 15660540,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98/2022.12/%E7%AD%94%E6%A1%88%E8%A7%A3%E6%9E%90/2022.12%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98%E7%AC%AC3%E5%A5%97%E7%AD%94%E6%A1%88%E5%8F%8A%E8%AF%A6%E8%A7%A3.pdf"
+    },
+    {
+      "path": "六级真题/2023.06/真题PDF/2023.06六级真题第1套.pdf",
+      "aliases": [],
+      "sha": "6f2605febf789beab1e851ba1b6629f4cf1418df",
+      "size": 5265740,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98/2023.06/%E7%9C%9F%E9%A2%98PDF/2023.06%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98%E7%AC%AC1%E5%A5%97.pdf"
+    },
+    {
+      "path": "六级真题/2023.06/真题PDF/2023.06六级真题第2套.pdf",
+      "aliases": [],
+      "sha": "da08b85f89896b7951d4d3452fac82df9cff0020",
+      "size": 5357945,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98/2023.06/%E7%9C%9F%E9%A2%98PDF/2023.06%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98%E7%AC%AC2%E5%A5%97.pdf"
+    },
+    {
+      "path": "六级真题/2023.06/真题PDF/2023.06六级真题第3套.pdf",
+      "aliases": [],
+      "sha": "8a4c1cae1e45871fbd41fded5c279671152bc54e",
+      "size": 4084627,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98/2023.06/%E7%9C%9F%E9%A2%98PDF/2023.06%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98%E7%AC%AC3%E5%A5%97.pdf"
+    },
+    {
+      "path": "六级真题/2023.06/答案解析/2023.06六级真题第1套详解.pdf",
+      "aliases": [],
+      "sha": "35b0bc2fbe39725f4c620098b7fa4fcb9dc59642",
+      "size": 11502462,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98/2023.06/%E7%AD%94%E6%A1%88%E8%A7%A3%E6%9E%90/2023.06%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98%E7%AC%AC1%E5%A5%97%E8%AF%A6%E8%A7%A3.pdf"
+    },
+    {
+      "path": "六级真题/2023.06/答案解析/2023.06六级真题第2套详解.pdf",
+      "aliases": [],
+      "sha": "918724e346d1804845ece65b223ef0e4a8f73443",
+      "size": 11827896,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98/2023.06/%E7%AD%94%E6%A1%88%E8%A7%A3%E6%9E%90/2023.06%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98%E7%AC%AC2%E5%A5%97%E8%AF%A6%E8%A7%A3.pdf"
+    },
+    {
+      "path": "六级真题/2023.06/答案解析/2023.06六级真题第3套详解.pdf",
+      "aliases": [],
+      "sha": "cf401511ec99d864b37645f250daf53aeb4f2f19",
+      "size": 7247485,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98/2023.06/%E7%AD%94%E6%A1%88%E8%A7%A3%E6%9E%90/2023.06%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98%E7%AC%AC3%E5%A5%97%E8%AF%A6%E8%A7%A3.pdf"
+    },
+    {
+      "path": "六级真题/2023.12/真题PDF/2023.12六级真题第1套(1).pdf",
+      "aliases": [],
+      "sha": "5903075250273dc09ebeb76fc6c4c7b76bb539b0",
+      "size": 9184828,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98/2023.12/%E7%9C%9F%E9%A2%98PDF/2023.12%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98%E7%AC%AC1%E5%A5%97(1).pdf"
+    },
+    {
+      "path": "六级真题/2023.12/真题PDF/2023.12六级真题第2套(1).pdf",
+      "aliases": [],
+      "sha": "74b018eb8597003f53511c4a6b7e105628cdcc1f",
+      "size": 8928690,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98/2023.12/%E7%9C%9F%E9%A2%98PDF/2023.12%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98%E7%AC%AC2%E5%A5%97(1).pdf"
+    },
+    {
+      "path": "六级真题/2023.12/真题PDF/2023.12六级真题第3套(1).pdf",
+      "aliases": [],
+      "sha": "0bf39cc837a6deb31dbd5d9dfd9dccaf2de1f5db",
+      "size": 6806085,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98/2023.12/%E7%9C%9F%E9%A2%98PDF/2023.12%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98%E7%AC%AC3%E5%A5%97(1).pdf"
+    },
+    {
+      "path": "六级真题/2023.12/答案解析/2023.12英语六级解析第1套(1).pdf",
+      "aliases": [],
+      "sha": "5684099734dfb247eb96c54a27fa8bde60d03744",
+      "size": 35585423,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98/2023.12/%E7%AD%94%E6%A1%88%E8%A7%A3%E6%9E%90/2023.12%E8%8B%B1%E8%AF%AD%E5%85%AD%E7%BA%A7%E8%A7%A3%E6%9E%90%E7%AC%AC1%E5%A5%97(1).pdf"
+    },
+    {
+      "path": "六级真题/2023.12/答案解析/2023.12英语六级解析第2套(1).pdf",
+      "aliases": [],
+      "sha": "932686755e285ca53bf58ddc22cb5def32809021",
+      "size": 33877626,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98/2023.12/%E7%AD%94%E6%A1%88%E8%A7%A3%E6%9E%90/2023.12%E8%8B%B1%E8%AF%AD%E5%85%AD%E7%BA%A7%E8%A7%A3%E6%9E%90%E7%AC%AC2%E5%A5%97(1).pdf"
+    },
+    {
+      "path": "六级真题/2024.06/真题Word/2024年6月第1套英语六级真题【推荐使用PDF版】.docx",
+      "aliases": [],
+      "sha": "e50e01e8df6271638c0807e85c9e5bd3e713604d",
+      "size": 62310,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98/2024.06/%E7%9C%9F%E9%A2%98Word/2024%E5%B9%B46%E6%9C%88%E7%AC%AC1%E5%A5%97%E8%8B%B1%E8%AF%AD%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98%E3%80%90%E6%8E%A8%E8%8D%90%E4%BD%BF%E7%94%A8PDF%E7%89%88%E3%80%91.docx"
+    },
+    {
+      "path": "六级真题/2024.06/真题Word/2024年6月第2套英语六级真题【推荐使用PDF版】.docx",
+      "aliases": [],
+      "sha": "9272f8cbbbf7b4bd6ed81e8ab788be8c1c7a0e89",
+      "size": 68252,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98/2024.06/%E7%9C%9F%E9%A2%98Word/2024%E5%B9%B46%E6%9C%88%E7%AC%AC2%E5%A5%97%E8%8B%B1%E8%AF%AD%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98%E3%80%90%E6%8E%A8%E8%8D%90%E4%BD%BF%E7%94%A8PDF%E7%89%88%E3%80%91.docx"
+    },
+    {
+      "path": "六级真题/2024.06/真题Word/2024年6月第3套英语六级真题【推荐使用PDF版】.docx",
+      "aliases": [],
+      "sha": "2580ef3a78746ff4a68bf2b8461c49e6012d74d9",
+      "size": 51869,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98/2024.06/%E7%9C%9F%E9%A2%98Word/2024%E5%B9%B46%E6%9C%88%E7%AC%AC3%E5%A5%97%E8%8B%B1%E8%AF%AD%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98%E3%80%90%E6%8E%A8%E8%8D%90%E4%BD%BF%E7%94%A8PDF%E7%89%88%E3%80%91.docx"
+    },
+    {
+      "path": "六级真题/2024.06/答案解析/2024年6月第1套英语六级真题解析.pdf",
+      "aliases": [],
+      "sha": "8b540434bd0489a6f5d8d364e0aba659457c9db2",
+      "size": 2850717,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98/2024.06/%E7%AD%94%E6%A1%88%E8%A7%A3%E6%9E%90/2024%E5%B9%B46%E6%9C%88%E7%AC%AC1%E5%A5%97%E8%8B%B1%E8%AF%AD%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98%E8%A7%A3%E6%9E%90.pdf"
+    },
+    {
+      "path": "六级真题/2024.06/答案解析/2024年6月第2套英语六级真题解析.pdf",
+      "aliases": [],
+      "sha": "d71872b14b63fec471b1d5e526fd5c3d72e75801",
+      "size": 2779155,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98/2024.06/%E7%AD%94%E6%A1%88%E8%A7%A3%E6%9E%90/2024%E5%B9%B46%E6%9C%88%E7%AC%AC2%E5%A5%97%E8%8B%B1%E8%AF%AD%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98%E8%A7%A3%E6%9E%90.pdf"
+    },
+    {
+      "path": "六级真题/2024.06/答案解析/2024年6月第3套英语六级真题解析.pdf",
+      "aliases": [],
+      "sha": "79e25a4e4973dd425b3f0cc016dfa0b169eed9bb",
+      "size": 1603600,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98/2024.06/%E7%AD%94%E6%A1%88%E8%A7%A3%E6%9E%90/2024%E5%B9%B46%E6%9C%88%E7%AC%AC3%E5%A5%97%E8%8B%B1%E8%AF%AD%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98%E8%A7%A3%E6%9E%90.pdf"
+    },
+    {
+      "path": "六级真题/2024.12/真题PDF/2024.12六级真题第1套.pdf",
+      "aliases": [],
+      "sha": "36f1008dd916e65aed7dd8ad05cdd7416468662d",
+      "size": 1057885,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98/2024.12/%E7%9C%9F%E9%A2%98PDF/2024.12%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98%E7%AC%AC1%E5%A5%97.pdf"
+    },
+    {
+      "path": "六级真题/2024.12/真题PDF/2024.12六级真题第2套.pdf",
+      "aliases": [],
+      "sha": "542efee098efc8e6d9114f4f9b5342f41c4656ee",
+      "size": 1040345,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98/2024.12/%E7%9C%9F%E9%A2%98PDF/2024.12%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98%E7%AC%AC2%E5%A5%97.pdf"
+    },
+    {
+      "path": "六级真题/2024.12/真题PDF/2024.12六级真题第3套.pdf",
+      "aliases": [],
+      "sha": "34a5ff3822e78ee6621f0bad86629515470c9149",
+      "size": 863504,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98/2024.12/%E7%9C%9F%E9%A2%98PDF/2024.12%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98%E7%AC%AC3%E5%A5%97.pdf"
+    },
+    {
+      "path": "六级真题/2024.12/答案解析/2024.12英语六级解析第1套.pdf",
+      "aliases": [],
+      "sha": "8280e9f39c1f167287e87d4b0a6f6d0530b09fd9",
+      "size": 37651307,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98/2024.12/%E7%AD%94%E6%A1%88%E8%A7%A3%E6%9E%90/2024.12%E8%8B%B1%E8%AF%AD%E5%85%AD%E7%BA%A7%E8%A7%A3%E6%9E%90%E7%AC%AC1%E5%A5%97.pdf"
+    },
+    {
+      "path": "六级真题/2024.12/答案解析/2024.12英语六级解析第2套.pdf",
+      "aliases": [],
+      "sha": "8367fdc7b99f8f501ed1978ceba6467f7d401568",
+      "size": 37222607,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98/2024.12/%E7%AD%94%E6%A1%88%E8%A7%A3%E6%9E%90/2024.12%E8%8B%B1%E8%AF%AD%E5%85%AD%E7%BA%A7%E8%A7%A3%E6%9E%90%E7%AC%AC2%E5%A5%97.pdf"
+    },
+    {
+      "path": "六级真题/2024.12/答案解析/2024.12英语六级解析第3套.pdf",
+      "aliases": [],
+      "sha": "c9f0e3406a992424887583447e5ae95eb5d80a81",
+      "size": 22996178,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98/2024.12/%E7%AD%94%E6%A1%88%E8%A7%A3%E6%9E%90/2024.12%E8%8B%B1%E8%AF%AD%E5%85%AD%E7%BA%A7%E8%A7%A3%E6%9E%90%E7%AC%AC3%E5%A5%97.pdf"
+    },
+    {
+      "path": "六级真题/2025.06/真题PDF/2025.06六级真题第1套.pdf",
+      "aliases": [],
+      "sha": "86a2bcf81d6f48ffb663c94a0ca2058db98f4108",
+      "size": 35202278,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98/2025.06/%E7%9C%9F%E9%A2%98PDF/2025.06%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98%E7%AC%AC1%E5%A5%97.pdf"
+    },
+    {
+      "path": "六级真题/2025.06/真题PDF/2025.06六级真题第2套.pdf",
+      "aliases": [],
+      "sha": "8c8fa29bd21904e05ca8fd56e6794b71b42b232f",
+      "size": 33581242,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98/2025.06/%E7%9C%9F%E9%A2%98PDF/2025.06%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98%E7%AC%AC2%E5%A5%97.pdf"
+    },
+    {
+      "path": "六级真题/2025.06/真题PDF/2025.06六级真题第3套.pdf",
+      "aliases": [],
+      "sha": "3915e58256521c5c8958142d9eb213189b5cb16c",
+      "size": 26671249,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98/2025.06/%E7%9C%9F%E9%A2%98PDF/2025.06%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98%E7%AC%AC3%E5%A5%97.pdf"
+    },
+    {
+      "path": "六级真题/2025.06/答案解析/2025.06英语六级解析第1套.pdf",
+      "aliases": [],
+      "sha": "8935ad324ec1fe5382aa427185d9cc91ec3e0694",
+      "size": 44835252,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98/2025.06/%E7%AD%94%E6%A1%88%E8%A7%A3%E6%9E%90/2025.06%E8%8B%B1%E8%AF%AD%E5%85%AD%E7%BA%A7%E8%A7%A3%E6%9E%90%E7%AC%AC1%E5%A5%97.pdf"
+    },
+    {
+      "path": "六级真题/2025.06/答案解析/2025.06英语六级解析第2套.pdf",
+      "aliases": [],
+      "sha": "0103503bafff0b5e91046ab325d8da849b6b9708",
+      "size": 43150994,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98/2025.06/%E7%AD%94%E6%A1%88%E8%A7%A3%E6%9E%90/2025.06%E8%8B%B1%E8%AF%AD%E5%85%AD%E7%BA%A7%E8%A7%A3%E6%9E%90%E7%AC%AC2%E5%A5%97.pdf"
+    },
+    {
+      "path": "六级真题/2025.06/答案解析/2025.06英语六级解析第3套.pdf",
+      "aliases": [],
+      "sha": "7efd702706ed838ce1b086ac3e5fbb07b18c4dd7",
+      "size": 22434402,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98/2025.06/%E7%AD%94%E6%A1%88%E8%A7%A3%E6%9E%90/2025.06%E8%8B%B1%E8%AF%AD%E5%85%AD%E7%BA%A7%E8%A7%A3%E6%9E%90%E7%AC%AC3%E5%A5%97.pdf"
+    },
+    {
+      "path": "六级真题/2025.12/真题PDF/cet6_2025_12_1.pdf",
+      "aliases": [],
+      "sha": "188782f2637afee920970574c6c23c6714a7de6b",
+      "size": 1381327,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98/2025.12/%E7%9C%9F%E9%A2%98PDF/cet6_2025_12_1.pdf"
+    },
+    {
+      "path": "六级真题/2025.12/真题PDF/cet6_2025_12_2.pdf",
+      "aliases": [],
+      "sha": "0b83f862c335ec0b67b78b10a65deca620cb0a8c",
+      "size": 1346926,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98/2025.12/%E7%9C%9F%E9%A2%98PDF/cet6_2025_12_2.pdf"
+    },
+    {
+      "path": "六级真题/2025.12/真题PDF/cet6_2025_12_3.pdf",
+      "aliases": [],
+      "sha": "378000b31b0e3ce981203e916583d5fb52474db7",
+      "size": 1039500,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98/2025.12/%E7%9C%9F%E9%A2%98PDF/cet6_2025_12_3.pdf"
+    },
+    {
+      "path": "六级真题/2025.12/答案解析/cet6_2025_12_1_ans.pdf",
+      "aliases": [],
+      "sha": "ac8bd9a619653d87ea892693eba7263c14ef4b33",
+      "size": 862422,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98/2025.12/%E7%AD%94%E6%A1%88%E8%A7%A3%E6%9E%90/cet6_2025_12_1_ans.pdf"
+    },
+    {
+      "path": "六级真题/2025.12/答案解析/cet6_2025_12_2_ans.pdf",
+      "aliases": [],
+      "sha": "c5b056d4c34203368e4e3b88e1ec3be0a937cfa4",
+      "size": 900644,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98/2025.12/%E7%AD%94%E6%A1%88%E8%A7%A3%E6%9E%90/cet6_2025_12_2_ans.pdf"
+    },
+    {
+      "path": "六级真题/2025.12/答案解析/cet6_2025_12_3_ans.pdf",
+      "aliases": [],
+      "sha": "914f1ad6908feb838deee5c39b3ebf7d66f80237",
+      "size": 716009,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98/2025.12/%E7%AD%94%E6%A1%88%E8%A7%A3%E6%9E%90/cet6_2025_12_3_ans.pdf"
+    },
+    {
+      "path": "四级真题/2016.06/真题PDF/2016年6月大学英语四级第1套真题.pdf",
+      "aliases": [],
+      "sha": "081ad357233343987e9af869c8613e50364ace73",
+      "size": 487291,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%9B%9B%E7%BA%A7%E7%9C%9F%E9%A2%98/2016.06/%E7%9C%9F%E9%A2%98PDF/2016%E5%B9%B46%E6%9C%88%E5%A4%A7%E5%AD%A6%E8%8B%B1%E8%AF%AD%E5%9B%9B%E7%BA%A7%E7%AC%AC1%E5%A5%97%E7%9C%9F%E9%A2%98.pdf"
+    },
+    {
+      "path": "四级真题/2016.06/真题PDF/2016年6月大学英语四级第2套真题 .pdf",
+      "aliases": [],
+      "sha": "6387506fbd498e469c7e586fd891786e99b0559e",
+      "size": 364770,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%9B%9B%E7%BA%A7%E7%9C%9F%E9%A2%98/2016.06/%E7%9C%9F%E9%A2%98PDF/2016%E5%B9%B46%E6%9C%88%E5%A4%A7%E5%AD%A6%E8%8B%B1%E8%AF%AD%E5%9B%9B%E7%BA%A7%E7%AC%AC2%E5%A5%97%E7%9C%9F%E9%A2%98%20.pdf"
+    },
+    {
+      "path": "四级真题/2016.06/真题PDF/2016年6月大学英语四级第3套真题.pdf",
+      "aliases": [],
+      "sha": "59ae47c4b78b9c8d13863607f3fdadcaa87ec0f4",
+      "size": 306975,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%9B%9B%E7%BA%A7%E7%9C%9F%E9%A2%98/2016.06/%E7%9C%9F%E9%A2%98PDF/2016%E5%B9%B46%E6%9C%88%E5%A4%A7%E5%AD%A6%E8%8B%B1%E8%AF%AD%E5%9B%9B%E7%BA%A7%E7%AC%AC3%E5%A5%97%E7%9C%9F%E9%A2%98.pdf"
+    },
+    {
+      "path": "四级真题/2016.06/真题Word/2016年6月大学英语四级第1套真题.doc",
+      "aliases": [],
+      "sha": "f18ee473d086af5bd2172cd16e2c04efc64d37d9",
+      "size": 72192,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%9B%9B%E7%BA%A7%E7%9C%9F%E9%A2%98/2016.06/%E7%9C%9F%E9%A2%98Word/2016%E5%B9%B46%E6%9C%88%E5%A4%A7%E5%AD%A6%E8%8B%B1%E8%AF%AD%E5%9B%9B%E7%BA%A7%E7%AC%AC1%E5%A5%97%E7%9C%9F%E9%A2%98.doc"
+    },
+    {
+      "path": "四级真题/2016.06/真题Word/2016年6月大学英语四级第2套真题 .doc",
+      "aliases": [],
+      "sha": "7f24ff2e16b829efadded9673d6f7af9c1a22b3a",
+      "size": 79360,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%9B%9B%E7%BA%A7%E7%9C%9F%E9%A2%98/2016.06/%E7%9C%9F%E9%A2%98Word/2016%E5%B9%B46%E6%9C%88%E5%A4%A7%E5%AD%A6%E8%8B%B1%E8%AF%AD%E5%9B%9B%E7%BA%A7%E7%AC%AC2%E5%A5%97%E7%9C%9F%E9%A2%98%20.doc"
+    },
+    {
+      "path": "四级真题/2016.06/真题Word/2016年6月大学英语四级第3套真题.doc",
+      "aliases": [],
+      "sha": "e21399f8727c34993396c67acfc5fe2239a06fb9",
+      "size": 49152,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%9B%9B%E7%BA%A7%E7%9C%9F%E9%A2%98/2016.06/%E7%9C%9F%E9%A2%98Word/2016%E5%B9%B46%E6%9C%88%E5%A4%A7%E5%AD%A6%E8%8B%B1%E8%AF%AD%E5%9B%9B%E7%BA%A7%E7%AC%AC3%E5%A5%97%E7%9C%9F%E9%A2%98.doc"
+    },
+    {
+      "path": "四级真题/2016.06/答案解析/2016年6月大学英语四级第1套答案解析.pdf",
+      "aliases": [],
+      "sha": "5b4fee6c4f1dd70b5672022af816635500f75044",
+      "size": 589801,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%9B%9B%E7%BA%A7%E7%9C%9F%E9%A2%98/2016.06/%E7%AD%94%E6%A1%88%E8%A7%A3%E6%9E%90/2016%E5%B9%B46%E6%9C%88%E5%A4%A7%E5%AD%A6%E8%8B%B1%E8%AF%AD%E5%9B%9B%E7%BA%A7%E7%AC%AC1%E5%A5%97%E7%AD%94%E6%A1%88%E8%A7%A3%E6%9E%90.pdf"
+    },
+    {
+      "path": "四级真题/2016.06/答案解析/2016年6月大学英语四级第2套答案解析.pdf",
+      "aliases": [],
+      "sha": "95c6411c79af21583fdad9c7d48a1f666bd489a9",
+      "size": 877070,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%9B%9B%E7%BA%A7%E7%9C%9F%E9%A2%98/2016.06/%E7%AD%94%E6%A1%88%E8%A7%A3%E6%9E%90/2016%E5%B9%B46%E6%9C%88%E5%A4%A7%E5%AD%A6%E8%8B%B1%E8%AF%AD%E5%9B%9B%E7%BA%A7%E7%AC%AC2%E5%A5%97%E7%AD%94%E6%A1%88%E8%A7%A3%E6%9E%90.pdf"
+    },
+    {
+      "path": "四级真题/2016.06/答案解析/2016年6月大学英语四级第3套答案解析.pdf",
+      "aliases": [],
+      "sha": "1776d96e7aba3c169af5b705e6faa7fa301e4711",
+      "size": 579254,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%9B%9B%E7%BA%A7%E7%9C%9F%E9%A2%98/2016.06/%E7%AD%94%E6%A1%88%E8%A7%A3%E6%9E%90/2016%E5%B9%B46%E6%9C%88%E5%A4%A7%E5%AD%A6%E8%8B%B1%E8%AF%AD%E5%9B%9B%E7%BA%A7%E7%AC%AC3%E5%A5%97%E7%AD%94%E6%A1%88%E8%A7%A3%E6%9E%90.pdf"
+    },
+    {
+      "path": "四级真题/2016.12/真题PDF/2016年12月四级真题（第一套）.pdf",
+      "aliases": [],
+      "sha": "30c775bb3ee1dfe2318cd9110183c35a5e02ea01",
+      "size": 288610,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%9B%9B%E7%BA%A7%E7%9C%9F%E9%A2%98/2016.12/%E7%9C%9F%E9%A2%98PDF/2016%E5%B9%B412%E6%9C%88%E5%9B%9B%E7%BA%A7%E7%9C%9F%E9%A2%98%EF%BC%88%E7%AC%AC%E4%B8%80%E5%A5%97%EF%BC%89.pdf"
+    },
+    {
+      "path": "四级真题/2016.12/真题PDF/2016年12月四级真题（第三套).pdf",
+      "aliases": [],
+      "sha": "77015a290569f55eae818361a0f983b8aada2d50",
+      "size": 377891,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%9B%9B%E7%BA%A7%E7%9C%9F%E9%A2%98/2016.12/%E7%9C%9F%E9%A2%98PDF/2016%E5%B9%B412%E6%9C%88%E5%9B%9B%E7%BA%A7%E7%9C%9F%E9%A2%98%EF%BC%88%E7%AC%AC%E4%B8%89%E5%A5%97).pdf"
+    },
+    {
+      "path": "四级真题/2016.12/真题PDF/2016年12月四级真题（第二套）.pdf",
+      "aliases": [],
+      "sha": "192245c405940898f87d071696f1bde5bb323c4b",
+      "size": 380918,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%9B%9B%E7%BA%A7%E7%9C%9F%E9%A2%98/2016.12/%E7%9C%9F%E9%A2%98PDF/2016%E5%B9%B412%E6%9C%88%E5%9B%9B%E7%BA%A7%E7%9C%9F%E9%A2%98%EF%BC%88%E7%AC%AC%E4%BA%8C%E5%A5%97%EF%BC%89.pdf"
+    },
+    {
+      "path": "四级真题/2016.12/真题Word/2016年12月四级真题（第一套）.doc",
+      "aliases": [],
+      "sha": "a0841003d9c8de0fa7d5c12b9373f2d0ae5db298",
+      "size": 57856,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%9B%9B%E7%BA%A7%E7%9C%9F%E9%A2%98/2016.12/%E7%9C%9F%E9%A2%98Word/2016%E5%B9%B412%E6%9C%88%E5%9B%9B%E7%BA%A7%E7%9C%9F%E9%A2%98%EF%BC%88%E7%AC%AC%E4%B8%80%E5%A5%97%EF%BC%89.doc"
+    },
+    {
+      "path": "四级真题/2016.12/真题Word/2016年12月四级真题（第三套).docx",
+      "aliases": [],
+      "sha": "18567e67df4a1629758c86b8ea24fa03e1967f71",
+      "size": 27847,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%9B%9B%E7%BA%A7%E7%9C%9F%E9%A2%98/2016.12/%E7%9C%9F%E9%A2%98Word/2016%E5%B9%B412%E6%9C%88%E5%9B%9B%E7%BA%A7%E7%9C%9F%E9%A2%98%EF%BC%88%E7%AC%AC%E4%B8%89%E5%A5%97).docx"
+    },
+    {
+      "path": "四级真题/2016.12/真题Word/2016年12月四级真题（第二套）.docx",
+      "aliases": [],
+      "sha": "2448189bf0bef3ae9717596112df20fdf1beb603",
+      "size": 32803,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%9B%9B%E7%BA%A7%E7%9C%9F%E9%A2%98/2016.12/%E7%9C%9F%E9%A2%98Word/2016%E5%B9%B412%E6%9C%88%E5%9B%9B%E7%BA%A7%E7%9C%9F%E9%A2%98%EF%BC%88%E7%AC%AC%E4%BA%8C%E5%A5%97%EF%BC%89.docx"
+    },
+    {
+      "path": "四级真题/2016.12/答案解析/2016年12月四级答案及解析（第一套）.pdf",
+      "aliases": [],
+      "sha": "8e205ac9564df8041913117112ead8a92510d5f9",
+      "size": 3495992,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%9B%9B%E7%BA%A7%E7%9C%9F%E9%A2%98/2016.12/%E7%AD%94%E6%A1%88%E8%A7%A3%E6%9E%90/2016%E5%B9%B412%E6%9C%88%E5%9B%9B%E7%BA%A7%E7%AD%94%E6%A1%88%E5%8F%8A%E8%A7%A3%E6%9E%90%EF%BC%88%E7%AC%AC%E4%B8%80%E5%A5%97%EF%BC%89.pdf"
+    },
+    {
+      "path": "四级真题/2016.12/答案解析/2016年12月四级答案及解析（第三套）.pdf",
+      "aliases": [],
+      "sha": "fda36de2130610f01d228713ec94ec2b51d4da9e",
+      "size": 3415122,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%9B%9B%E7%BA%A7%E7%9C%9F%E9%A2%98/2016.12/%E7%AD%94%E6%A1%88%E8%A7%A3%E6%9E%90/2016%E5%B9%B412%E6%9C%88%E5%9B%9B%E7%BA%A7%E7%AD%94%E6%A1%88%E5%8F%8A%E8%A7%A3%E6%9E%90%EF%BC%88%E7%AC%AC%E4%B8%89%E5%A5%97%EF%BC%89.pdf"
+    },
+    {
+      "path": "四级真题/2016.12/答案解析/2016年12月四级答案及解析（第二套）.pdf",
+      "aliases": [],
+      "sha": "1f445e291a333f7ef33716edbd739b6adf72105e",
+      "size": 3434732,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%9B%9B%E7%BA%A7%E7%9C%9F%E9%A2%98/2016.12/%E7%AD%94%E6%A1%88%E8%A7%A3%E6%9E%90/2016%E5%B9%B412%E6%9C%88%E5%9B%9B%E7%BA%A7%E7%AD%94%E6%A1%88%E5%8F%8A%E8%A7%A3%E6%9E%90%EF%BC%88%E7%AC%AC%E4%BA%8C%E5%A5%97%EF%BC%89.pdf"
+    },
+    {
+      "path": "四级真题/2017.06/真题PDF/2017.06四级真题第1套.pdf",
+      "aliases": [],
+      "sha": "822f35b96433fa7fd1ed0011089817e4077c105a",
+      "size": 692526,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%9B%9B%E7%BA%A7%E7%9C%9F%E9%A2%98/2017.06/%E7%9C%9F%E9%A2%98PDF/2017.06%E5%9B%9B%E7%BA%A7%E7%9C%9F%E9%A2%98%E7%AC%AC1%E5%A5%97.pdf"
+    },
+    {
+      "path": "四级真题/2017.06/真题PDF/2017.06四级真题第2套.pdf",
+      "aliases": [],
+      "sha": "b96636b59401815427d60f5486ab9997b02cd249",
+      "size": 694966,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%9B%9B%E7%BA%A7%E7%9C%9F%E9%A2%98/2017.06/%E7%9C%9F%E9%A2%98PDF/2017.06%E5%9B%9B%E7%BA%A7%E7%9C%9F%E9%A2%98%E7%AC%AC2%E5%A5%97.pdf"
+    },
+    {
+      "path": "四级真题/2017.06/真题PDF/2017.06四级真题第3套.pdf",
+      "aliases": [],
+      "sha": "007bdd242880aa569dc8e2a75026691ce14daf77",
+      "size": 654493,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%9B%9B%E7%BA%A7%E7%9C%9F%E9%A2%98/2017.06/%E7%9C%9F%E9%A2%98PDF/2017.06%E5%9B%9B%E7%BA%A7%E7%9C%9F%E9%A2%98%E7%AC%AC3%E5%A5%97.pdf"
+    },
+    {
+      "path": "四级真题/2017.06/真题Word/2017年6月大学英语四级真题1.docx",
+      "aliases": [],
+      "sha": "5ddb9806afb5397d855d2156f7766defa66c91e1",
+      "size": 37797,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%9B%9B%E7%BA%A7%E7%9C%9F%E9%A2%98/2017.06/%E7%9C%9F%E9%A2%98Word/2017%E5%B9%B46%E6%9C%88%E5%A4%A7%E5%AD%A6%E8%8B%B1%E8%AF%AD%E5%9B%9B%E7%BA%A7%E7%9C%9F%E9%A2%981.docx"
+    },
+    {
+      "path": "四级真题/2017.06/真题Word/2017年6月大学英语四级真题2.docx",
+      "aliases": [],
+      "sha": "c92d5b031d28970307667232d282824e817cd4c1",
+      "size": 38756,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%9B%9B%E7%BA%A7%E7%9C%9F%E9%A2%98/2017.06/%E7%9C%9F%E9%A2%98Word/2017%E5%B9%B46%E6%9C%88%E5%A4%A7%E5%AD%A6%E8%8B%B1%E8%AF%AD%E5%9B%9B%E7%BA%A7%E7%9C%9F%E9%A2%982.docx"
+    },
+    {
+      "path": "四级真题/2017.06/真题Word/2017年6月大学英语四级真题3.docx",
+      "aliases": [],
+      "sha": "041c9ab2c59c9b398ab8820c333bd5da4f0ff8f6",
+      "size": 30548,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%9B%9B%E7%BA%A7%E7%9C%9F%E9%A2%98/2017.06/%E7%9C%9F%E9%A2%98Word/2017%E5%B9%B46%E6%9C%88%E5%A4%A7%E5%AD%A6%E8%8B%B1%E8%AF%AD%E5%9B%9B%E7%BA%A7%E7%9C%9F%E9%A2%983.docx"
+    },
+    {
+      "path": "四级真题/2017.06/答案解析/2017年6月英语四级真题（卷一）答案解析.pdf",
+      "aliases": [],
+      "sha": "406d3bebe5cf7f861add35d86c6ae24cd4685264",
+      "size": 1831943,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%9B%9B%E7%BA%A7%E7%9C%9F%E9%A2%98/2017.06/%E7%AD%94%E6%A1%88%E8%A7%A3%E6%9E%90/2017%E5%B9%B46%E6%9C%88%E8%8B%B1%E8%AF%AD%E5%9B%9B%E7%BA%A7%E7%9C%9F%E9%A2%98%EF%BC%88%E5%8D%B7%E4%B8%80%EF%BC%89%E7%AD%94%E6%A1%88%E8%A7%A3%E6%9E%90.pdf"
+    },
+    {
+      "path": "四级真题/2017.06/答案解析/2017年6月英语四级真题（卷三）答案解析.pdf",
+      "aliases": [],
+      "sha": "9b3bdfedc691dab62b4ecaab37b22b2e484d226b",
+      "size": 1481988,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%9B%9B%E7%BA%A7%E7%9C%9F%E9%A2%98/2017.06/%E7%AD%94%E6%A1%88%E8%A7%A3%E6%9E%90/2017%E5%B9%B46%E6%9C%88%E8%8B%B1%E8%AF%AD%E5%9B%9B%E7%BA%A7%E7%9C%9F%E9%A2%98%EF%BC%88%E5%8D%B7%E4%B8%89%EF%BC%89%E7%AD%94%E6%A1%88%E8%A7%A3%E6%9E%90.pdf"
+    },
+    {
+      "path": "四级真题/2017.06/答案解析/2017年6月英语四级真题（卷二）答案解析.pdf",
+      "aliases": [],
+      "sha": "ae0c11e18e92bb758a59f6e6a17ee9d9d136cfd8",
+      "size": 1810526,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%9B%9B%E7%BA%A7%E7%9C%9F%E9%A2%98/2017.06/%E7%AD%94%E6%A1%88%E8%A7%A3%E6%9E%90/2017%E5%B9%B46%E6%9C%88%E8%8B%B1%E8%AF%AD%E5%9B%9B%E7%BA%A7%E7%9C%9F%E9%A2%98%EF%BC%88%E5%8D%B7%E4%BA%8C%EF%BC%89%E7%AD%94%E6%A1%88%E8%A7%A3%E6%9E%90.pdf"
+    },
+    {
+      "path": "四级真题/2017.12/真题PDF/2017.12四级真题（卷1）.pdf",
+      "aliases": [],
+      "sha": "dcfb6cd617d3b0cb71bd36606647bc8f52fd12ae",
+      "size": 258774,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%9B%9B%E7%BA%A7%E7%9C%9F%E9%A2%98/2017.12/%E7%9C%9F%E9%A2%98PDF/2017.12%E5%9B%9B%E7%BA%A7%E7%9C%9F%E9%A2%98%EF%BC%88%E5%8D%B71%EF%BC%89.pdf"
+    },
+    {
+      "path": "四级真题/2017.12/真题PDF/2017.12四级真题（卷2）.pdf",
+      "aliases": [],
+      "sha": "a9989a7efd077597435bd9029b97ecb49c09c520",
+      "size": 290797,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%9B%9B%E7%BA%A7%E7%9C%9F%E9%A2%98/2017.12/%E7%9C%9F%E9%A2%98PDF/2017.12%E5%9B%9B%E7%BA%A7%E7%9C%9F%E9%A2%98%EF%BC%88%E5%8D%B72%EF%BC%89.pdf"
+    },
+    {
+      "path": "四级真题/2017.12/真题PDF/2017.12四级真题（卷3）.pdf",
+      "aliases": [],
+      "sha": "f9df9e20a498d37e3cc648be743bb12ac4fd7e83",
+      "size": 288249,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%9B%9B%E7%BA%A7%E7%9C%9F%E9%A2%98/2017.12/%E7%9C%9F%E9%A2%98PDF/2017.12%E5%9B%9B%E7%BA%A7%E7%9C%9F%E9%A2%98%EF%BC%88%E5%8D%B73%EF%BC%89.pdf"
+    },
+    {
+      "path": "四级真题/2017.12/真题Word/2017年12月英语四级真题（卷一）.docx",
+      "aliases": [],
+      "sha": "80b91d38929226815c289b22f6f644820dba43c0",
+      "size": 29518,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%9B%9B%E7%BA%A7%E7%9C%9F%E9%A2%98/2017.12/%E7%9C%9F%E9%A2%98Word/2017%E5%B9%B412%E6%9C%88%E8%8B%B1%E8%AF%AD%E5%9B%9B%E7%BA%A7%E7%9C%9F%E9%A2%98%EF%BC%88%E5%8D%B7%E4%B8%80%EF%BC%89.docx"
+    },
+    {
+      "path": "四级真题/2017.12/真题Word/2017年12月英语四级真题（卷三）.docx",
+      "aliases": [],
+      "sha": "dfd6c6ee46fd1c6c66ef84d1e305ea38d0b2ec53",
+      "size": 29020,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%9B%9B%E7%BA%A7%E7%9C%9F%E9%A2%98/2017.12/%E7%9C%9F%E9%A2%98Word/2017%E5%B9%B412%E6%9C%88%E8%8B%B1%E8%AF%AD%E5%9B%9B%E7%BA%A7%E7%9C%9F%E9%A2%98%EF%BC%88%E5%8D%B7%E4%B8%89%EF%BC%89.docx"
+    },
+    {
+      "path": "四级真题/2017.12/真题Word/2017年12月英语四级真题（卷二）.doc",
+      "aliases": [],
+      "sha": "85ecd7f70ed6efe96f25843749079d174e2b120f",
+      "size": 100864,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%9B%9B%E7%BA%A7%E7%9C%9F%E9%A2%98/2017.12/%E7%9C%9F%E9%A2%98Word/2017%E5%B9%B412%E6%9C%88%E8%8B%B1%E8%AF%AD%E5%9B%9B%E7%BA%A7%E7%9C%9F%E9%A2%98%EF%BC%88%E5%8D%B7%E4%BA%8C%EF%BC%89.doc"
+    },
+    {
+      "path": "四级真题/2017.12/答案解析/2017年12月英语四级真题答案及解析（第一套）.pdf",
+      "aliases": [],
+      "sha": "9347a5645387cebff8bd08f0d0f968bd6d03bb92",
+      "size": 523347,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%9B%9B%E7%BA%A7%E7%9C%9F%E9%A2%98/2017.12/%E7%AD%94%E6%A1%88%E8%A7%A3%E6%9E%90/2017%E5%B9%B412%E6%9C%88%E8%8B%B1%E8%AF%AD%E5%9B%9B%E7%BA%A7%E7%9C%9F%E9%A2%98%E7%AD%94%E6%A1%88%E5%8F%8A%E8%A7%A3%E6%9E%90%EF%BC%88%E7%AC%AC%E4%B8%80%E5%A5%97%EF%BC%89.pdf"
+    },
+    {
+      "path": "四级真题/2017.12/答案解析/2017年12月英语四级真题答案及解析（第三套）.pdf",
+      "aliases": [],
+      "sha": "07fd05525ade79aaf9d627a9c48e27ff3771f7c9",
+      "size": 371287,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%9B%9B%E7%BA%A7%E7%9C%9F%E9%A2%98/2017.12/%E7%AD%94%E6%A1%88%E8%A7%A3%E6%9E%90/2017%E5%B9%B412%E6%9C%88%E8%8B%B1%E8%AF%AD%E5%9B%9B%E7%BA%A7%E7%9C%9F%E9%A2%98%E7%AD%94%E6%A1%88%E5%8F%8A%E8%A7%A3%E6%9E%90%EF%BC%88%E7%AC%AC%E4%B8%89%E5%A5%97%EF%BC%89.pdf"
+    },
+    {
+      "path": "四级真题/2017.12/答案解析/2017年12月英语四级真题答案及解析（第二套）.pdf",
+      "aliases": [],
+      "sha": "c3de490b1717b145b53b0e96d6f4d92c45eeefa8",
+      "size": 428901,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%9B%9B%E7%BA%A7%E7%9C%9F%E9%A2%98/2017.12/%E7%AD%94%E6%A1%88%E8%A7%A3%E6%9E%90/2017%E5%B9%B412%E6%9C%88%E8%8B%B1%E8%AF%AD%E5%9B%9B%E7%BA%A7%E7%9C%9F%E9%A2%98%E7%AD%94%E6%A1%88%E5%8F%8A%E8%A7%A3%E6%9E%90%EF%BC%88%E7%AC%AC%E4%BA%8C%E5%A5%97%EF%BC%89.pdf"
+    },
+    {
+      "path": "四级真题/2018.06/真题PDF/2018.06四级真题第1套.pdf",
+      "aliases": [],
+      "sha": "1b51c83f226d804d5b172a5acea7eece7a459086",
+      "size": 717095,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%9B%9B%E7%BA%A7%E7%9C%9F%E9%A2%98/2018.06/%E7%9C%9F%E9%A2%98PDF/2018.06%E5%9B%9B%E7%BA%A7%E7%9C%9F%E9%A2%98%E7%AC%AC1%E5%A5%97.pdf"
+    },
+    {
+      "path": "四级真题/2018.06/真题PDF/2018.06四级真题第2套.pdf",
+      "aliases": [],
+      "sha": "5d0e672e38f0ae42a75b587af3d955bbc5b042f1",
+      "size": 737771,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%9B%9B%E7%BA%A7%E7%9C%9F%E9%A2%98/2018.06/%E7%9C%9F%E9%A2%98PDF/2018.06%E5%9B%9B%E7%BA%A7%E7%9C%9F%E9%A2%98%E7%AC%AC2%E5%A5%97.pdf"
+    },
+    {
+      "path": "四级真题/2018.06/真题PDF/2018.06四级真题第3套.pdf",
+      "aliases": [],
+      "sha": "b9c334c2ecac65dc1200fb20a739874a166df3da",
+      "size": 583214,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%9B%9B%E7%BA%A7%E7%9C%9F%E9%A2%98/2018.06/%E7%9C%9F%E9%A2%98PDF/2018.06%E5%9B%9B%E7%BA%A7%E7%9C%9F%E9%A2%98%E7%AC%AC3%E5%A5%97.pdf"
+    },
+    {
+      "path": "四级真题/2018.06/真题Word/2018.06真题第1套.doc",
+      "aliases": [],
+      "sha": "cb68c4f281168cc41883a9b3c17c253592e7566d",
+      "size": 94720,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%9B%9B%E7%BA%A7%E7%9C%9F%E9%A2%98/2018.06/%E7%9C%9F%E9%A2%98Word/2018.06%E7%9C%9F%E9%A2%98%E7%AC%AC1%E5%A5%97.doc"
+    },
+    {
+      "path": "四级真题/2018.06/真题Word/2018.06真题第2套.doc",
+      "aliases": [],
+      "sha": "d4be26ee9b94043325bc4cfccf5dc052d675da2c",
+      "size": 95803,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%9B%9B%E7%BA%A7%E7%9C%9F%E9%A2%98/2018.06/%E7%9C%9F%E9%A2%98Word/2018.06%E7%9C%9F%E9%A2%98%E7%AC%AC2%E5%A5%97.doc"
+    },
+    {
+      "path": "四级真题/2018.06/真题Word/2018.06真题第3套.doc",
+      "aliases": [],
+      "sha": "614fde90e0d5fc365c155ad1dce25e70621441ae",
+      "size": 52224,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%9B%9B%E7%BA%A7%E7%9C%9F%E9%A2%98/2018.06/%E7%9C%9F%E9%A2%98Word/2018.06%E7%9C%9F%E9%A2%98%E7%AC%AC3%E5%A5%97.doc"
+    },
+    {
+      "path": "四级真题/2018.06/答案解析/2018年6月英语四级真题答案解析（卷一）.pdf",
+      "aliases": [],
+      "sha": "6f397d1a351f4edc8bdb396240a9bbefed8eeb87",
+      "size": 499749,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%9B%9B%E7%BA%A7%E7%9C%9F%E9%A2%98/2018.06/%E7%AD%94%E6%A1%88%E8%A7%A3%E6%9E%90/2018%E5%B9%B46%E6%9C%88%E8%8B%B1%E8%AF%AD%E5%9B%9B%E7%BA%A7%E7%9C%9F%E9%A2%98%E7%AD%94%E6%A1%88%E8%A7%A3%E6%9E%90%EF%BC%88%E5%8D%B7%E4%B8%80%EF%BC%89.pdf"
+    },
+    {
+      "path": "四级真题/2018.06/答案解析/2018年6月英语四级真题答案解析（卷三）.pdf",
+      "aliases": [],
+      "sha": "8c32ec5ef2bd39c0bf62607205a3b71a5dd3c30e",
+      "size": 413144,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%9B%9B%E7%BA%A7%E7%9C%9F%E9%A2%98/2018.06/%E7%AD%94%E6%A1%88%E8%A7%A3%E6%9E%90/2018%E5%B9%B46%E6%9C%88%E8%8B%B1%E8%AF%AD%E5%9B%9B%E7%BA%A7%E7%9C%9F%E9%A2%98%E7%AD%94%E6%A1%88%E8%A7%A3%E6%9E%90%EF%BC%88%E5%8D%B7%E4%B8%89%EF%BC%89.pdf"
+    },
+    {
+      "path": "四级真题/2018.06/答案解析/2018年6月英语四级真题答案解析（卷二）.pdf",
+      "aliases": [],
+      "sha": "a0698462dc4988b06b5c096e9ac70dbe38c17d0e",
+      "size": 501137,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%9B%9B%E7%BA%A7%E7%9C%9F%E9%A2%98/2018.06/%E7%AD%94%E6%A1%88%E8%A7%A3%E6%9E%90/2018%E5%B9%B46%E6%9C%88%E8%8B%B1%E8%AF%AD%E5%9B%9B%E7%BA%A7%E7%9C%9F%E9%A2%98%E7%AD%94%E6%A1%88%E8%A7%A3%E6%9E%90%EF%BC%88%E5%8D%B7%E4%BA%8C%EF%BC%89.pdf"
+    },
+    {
+      "path": "四级真题/2018.12/真题PDF/2018.12四级真题第1套.pdf",
+      "aliases": [],
+      "sha": "a71d2d9c2b703c1581fa3c72346e492489fba4c3",
+      "size": 602836,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%9B%9B%E7%BA%A7%E7%9C%9F%E9%A2%98/2018.12/%E7%9C%9F%E9%A2%98PDF/2018.12%E5%9B%9B%E7%BA%A7%E7%9C%9F%E9%A2%98%E7%AC%AC1%E5%A5%97.pdf"
+    },
+    {
+      "path": "四级真题/2018.12/真题PDF/2018.12四级真题第2套.pdf",
+      "aliases": [],
+      "sha": "120bc816e36dbec31ec501a5fec207cb11d384f3",
+      "size": 613055,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%9B%9B%E7%BA%A7%E7%9C%9F%E9%A2%98/2018.12/%E7%9C%9F%E9%A2%98PDF/2018.12%E5%9B%9B%E7%BA%A7%E7%9C%9F%E9%A2%98%E7%AC%AC2%E5%A5%97.pdf"
+    },
+    {
+      "path": "四级真题/2018.12/真题PDF/2018.12四级真题第3套.pdf",
+      "aliases": [],
+      "sha": "21eadf3cbcfba393a7f1a977c19a6b4825de9497",
+      "size": 554434,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%9B%9B%E7%BA%A7%E7%9C%9F%E9%A2%98/2018.12/%E7%9C%9F%E9%A2%98PDF/2018.12%E5%9B%9B%E7%BA%A7%E7%9C%9F%E9%A2%98%E7%AC%AC3%E5%A5%97.pdf"
+    },
+    {
+      "path": "四级真题/2018.12/真题Word/2018年12月四级真题第一套.docx",
+      "aliases": [],
+      "sha": "14f446a44fb9f59c715baf360af9c22e4f46bc0d",
+      "size": 34367,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%9B%9B%E7%BA%A7%E7%9C%9F%E9%A2%98/2018.12/%E7%9C%9F%E9%A2%98Word/2018%E5%B9%B412%E6%9C%88%E5%9B%9B%E7%BA%A7%E7%9C%9F%E9%A2%98%E7%AC%AC%E4%B8%80%E5%A5%97.docx"
+    },
+    {
+      "path": "四级真题/2018.12/真题Word/2018年12月四级真题第三套.docx",
+      "aliases": [],
+      "sha": "625d484661a780502617b0ff6642d48558ffd3f9",
+      "size": 32224,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%9B%9B%E7%BA%A7%E7%9C%9F%E9%A2%98/2018.12/%E7%9C%9F%E9%A2%98Word/2018%E5%B9%B412%E6%9C%88%E5%9B%9B%E7%BA%A7%E7%9C%9F%E9%A2%98%E7%AC%AC%E4%B8%89%E5%A5%97.docx"
+    },
+    {
+      "path": "四级真题/2018.12/真题Word/2018年12月四级真题第二套.docx",
+      "aliases": [],
+      "sha": "bd7edf959ad45e38fdcc0a30e11a8ae4ff33bc6c",
+      "size": 37245,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%9B%9B%E7%BA%A7%E7%9C%9F%E9%A2%98/2018.12/%E7%9C%9F%E9%A2%98Word/2018%E5%B9%B412%E6%9C%88%E5%9B%9B%E7%BA%A7%E7%9C%9F%E9%A2%98%E7%AC%AC%E4%BA%8C%E5%A5%97.docx"
+    },
+    {
+      "path": "四级真题/2018.12/答案解析/2018.12四级答案解析第一套.pdf",
+      "aliases": [],
+      "sha": "017bb3271305a80cb975903918ec4193cb43798e",
+      "size": 11068913,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%9B%9B%E7%BA%A7%E7%9C%9F%E9%A2%98/2018.12/%E7%AD%94%E6%A1%88%E8%A7%A3%E6%9E%90/2018.12%E5%9B%9B%E7%BA%A7%E7%AD%94%E6%A1%88%E8%A7%A3%E6%9E%90%E7%AC%AC%E4%B8%80%E5%A5%97.pdf"
+    },
+    {
+      "path": "四级真题/2018.12/答案解析/2018.12四级答案解析第三套.pdf",
+      "aliases": [],
+      "sha": "3efcfd48b4ac5895548c7049258ae98c8ed477ed",
+      "size": 7115639,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%9B%9B%E7%BA%A7%E7%9C%9F%E9%A2%98/2018.12/%E7%AD%94%E6%A1%88%E8%A7%A3%E6%9E%90/2018.12%E5%9B%9B%E7%BA%A7%E7%AD%94%E6%A1%88%E8%A7%A3%E6%9E%90%E7%AC%AC%E4%B8%89%E5%A5%97.pdf"
+    },
+    {
+      "path": "四级真题/2018.12/答案解析/2018.12四级答案解析第二套.pdf",
+      "aliases": [],
+      "sha": "b933690bd69727dadee055647fb9bf776120b4cd",
+      "size": 10360866,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%9B%9B%E7%BA%A7%E7%9C%9F%E9%A2%98/2018.12/%E7%AD%94%E6%A1%88%E8%A7%A3%E6%9E%90/2018.12%E5%9B%9B%E7%BA%A7%E7%AD%94%E6%A1%88%E8%A7%A3%E6%9E%90%E7%AC%AC%E4%BA%8C%E5%A5%97.pdf"
+    },
+    {
+      "path": "四级真题/2019.06/真题PDF/2019.06四级真题（第1套）.pdf",
+      "aliases": [],
+      "sha": "e6f11d78b966063fb281f955337dbf2ca8d17716",
+      "size": 451631,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%9B%9B%E7%BA%A7%E7%9C%9F%E9%A2%98/2019.06/%E7%9C%9F%E9%A2%98PDF/2019.06%E5%9B%9B%E7%BA%A7%E7%9C%9F%E9%A2%98%EF%BC%88%E7%AC%AC1%E5%A5%97%EF%BC%89.pdf"
+    },
+    {
+      "path": "四级真题/2019.06/真题PDF/2019.06四级真题（第2套）.pdf",
+      "aliases": [],
+      "sha": "63d4bd0cff39e704f5f33a121d8980d7680d4465",
+      "size": 407565,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%9B%9B%E7%BA%A7%E7%9C%9F%E9%A2%98/2019.06/%E7%9C%9F%E9%A2%98PDF/2019.06%E5%9B%9B%E7%BA%A7%E7%9C%9F%E9%A2%98%EF%BC%88%E7%AC%AC2%E5%A5%97%EF%BC%89.pdf"
+    },
+    {
+      "path": "四级真题/2019.06/真题PDF/2019.06四级真题（第3套）.pdf",
+      "aliases": [],
+      "sha": "adb59ce5ac049277370b20989ca66da1c3c9580c",
+      "size": 186005,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%9B%9B%E7%BA%A7%E7%9C%9F%E9%A2%98/2019.06/%E7%9C%9F%E9%A2%98PDF/2019.06%E5%9B%9B%E7%BA%A7%E7%9C%9F%E9%A2%98%EF%BC%88%E7%AC%AC3%E5%A5%97%EF%BC%89.pdf"
+    },
+    {
+      "path": "四级真题/2019.06/真题Word/2019年6月四级真题第一套.docx",
+      "aliases": [],
+      "sha": "1f2103698a439858c0de296ce2636c7766eefd54",
+      "size": 31785,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%9B%9B%E7%BA%A7%E7%9C%9F%E9%A2%98/2019.06/%E7%9C%9F%E9%A2%98Word/2019%E5%B9%B46%E6%9C%88%E5%9B%9B%E7%BA%A7%E7%9C%9F%E9%A2%98%E7%AC%AC%E4%B8%80%E5%A5%97.docx"
+    },
+    {
+      "path": "四级真题/2019.06/真题Word/2019年6月四级真题第三套.docx",
+      "aliases": [],
+      "sha": "15d52a482ceaa540d9e5a1dec2b41b06134af6bc",
+      "size": 28781,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%9B%9B%E7%BA%A7%E7%9C%9F%E9%A2%98/2019.06/%E7%9C%9F%E9%A2%98Word/2019%E5%B9%B46%E6%9C%88%E5%9B%9B%E7%BA%A7%E7%9C%9F%E9%A2%98%E7%AC%AC%E4%B8%89%E5%A5%97.docx"
+    },
+    {
+      "path": "四级真题/2019.06/真题Word/2019年6月四级真题第二套.docx",
+      "aliases": [],
+      "sha": "8a66317a97219503c3707b49eb7d51d2502b863a",
+      "size": 32305,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%9B%9B%E7%BA%A7%E7%9C%9F%E9%A2%98/2019.06/%E7%9C%9F%E9%A2%98Word/2019%E5%B9%B46%E6%9C%88%E5%9B%9B%E7%BA%A7%E7%9C%9F%E9%A2%98%E7%AC%AC%E4%BA%8C%E5%A5%97.docx"
+    },
+    {
+      "path": "四级真题/2019.06/答案解析/2019年6月份四级（第一套）答案解析.pdf",
+      "aliases": [],
+      "sha": "07d28eb318ea65f40ae90dffb2e3a1020eaddfe5",
+      "size": 9753720,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%9B%9B%E7%BA%A7%E7%9C%9F%E9%A2%98/2019.06/%E7%AD%94%E6%A1%88%E8%A7%A3%E6%9E%90/2019%E5%B9%B46%E6%9C%88%E4%BB%BD%E5%9B%9B%E7%BA%A7%EF%BC%88%E7%AC%AC%E4%B8%80%E5%A5%97%EF%BC%89%E7%AD%94%E6%A1%88%E8%A7%A3%E6%9E%90.pdf"
+    },
+    {
+      "path": "四级真题/2019.06/答案解析/2019年6月份四级（第三套）答案解析.pdf",
+      "aliases": [],
+      "sha": "4dff1db1edad142bb9b246aa603290cfeebc19aa",
+      "size": 1879370,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%9B%9B%E7%BA%A7%E7%9C%9F%E9%A2%98/2019.06/%E7%AD%94%E6%A1%88%E8%A7%A3%E6%9E%90/2019%E5%B9%B46%E6%9C%88%E4%BB%BD%E5%9B%9B%E7%BA%A7%EF%BC%88%E7%AC%AC%E4%B8%89%E5%A5%97%EF%BC%89%E7%AD%94%E6%A1%88%E8%A7%A3%E6%9E%90.pdf"
+    },
+    {
+      "path": "四级真题/2019.06/答案解析/2019年6月份四级（第二套）答案解析.pdf",
+      "aliases": [],
+      "sha": "ecade3fb56c266d28261c7d4a2df6fed896dc1dd",
+      "size": 8539424,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%9B%9B%E7%BA%A7%E7%9C%9F%E9%A2%98/2019.06/%E7%AD%94%E6%A1%88%E8%A7%A3%E6%9E%90/2019%E5%B9%B46%E6%9C%88%E4%BB%BD%E5%9B%9B%E7%BA%A7%EF%BC%88%E7%AC%AC%E4%BA%8C%E5%A5%97%EF%BC%89%E7%AD%94%E6%A1%88%E8%A7%A3%E6%9E%90.pdf"
+    },
+    {
+      "path": "四级真题/2019.12/真题PDF/2019.12月四级真题第1套【可复制可划线查词】.pdf",
+      "aliases": [],
+      "sha": "ee84f1120d477dfa6ad5f6fa3a59d4eb747553ab",
+      "size": 1043857,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%9B%9B%E7%BA%A7%E7%9C%9F%E9%A2%98/2019.12/%E7%9C%9F%E9%A2%98PDF/2019.12%E6%9C%88%E5%9B%9B%E7%BA%A7%E7%9C%9F%E9%A2%98%E7%AC%AC1%E5%A5%97%E3%80%90%E5%8F%AF%E5%A4%8D%E5%88%B6%E5%8F%AF%E5%88%92%E7%BA%BF%E6%9F%A5%E8%AF%8D%E3%80%91.pdf"
+    },
+    {
+      "path": "四级真题/2019.12/真题PDF/2019.12月四级真题第2套【可复制可划线查词】.pdf",
+      "aliases": [],
+      "sha": "2e6c443c1e0fd306a8094bbd1c5da1af931bb568",
+      "size": 994210,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%9B%9B%E7%BA%A7%E7%9C%9F%E9%A2%98/2019.12/%E7%9C%9F%E9%A2%98PDF/2019.12%E6%9C%88%E5%9B%9B%E7%BA%A7%E7%9C%9F%E9%A2%98%E7%AC%AC2%E5%A5%97%E3%80%90%E5%8F%AF%E5%A4%8D%E5%88%B6%E5%8F%AF%E5%88%92%E7%BA%BF%E6%9F%A5%E8%AF%8D%E3%80%91.pdf"
+    },
+    {
+      "path": "四级真题/2019.12/真题PDF/2019.12月四级真题第3套【可复制可划线查词】.pdf",
+      "aliases": [],
+      "sha": "f5b4ea32ce14def8995c3468edec8b9248253bea",
+      "size": 718291,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%9B%9B%E7%BA%A7%E7%9C%9F%E9%A2%98/2019.12/%E7%9C%9F%E9%A2%98PDF/2019.12%E6%9C%88%E5%9B%9B%E7%BA%A7%E7%9C%9F%E9%A2%98%E7%AC%AC3%E5%A5%97%E3%80%90%E5%8F%AF%E5%A4%8D%E5%88%B6%E5%8F%AF%E5%88%92%E7%BA%BF%E6%9F%A5%E8%AF%8D%E3%80%91.pdf"
+    },
+    {
+      "path": "四级真题/2019.12/真题Word/2019年12月四级真题第1套.docx",
+      "aliases": [],
+      "sha": "0359de4ad9eec42d3282e2a5d5b11c3002a1482f",
+      "size": 46701,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%9B%9B%E7%BA%A7%E7%9C%9F%E9%A2%98/2019.12/%E7%9C%9F%E9%A2%98Word/2019%E5%B9%B412%E6%9C%88%E5%9B%9B%E7%BA%A7%E7%9C%9F%E9%A2%98%E7%AC%AC1%E5%A5%97.docx"
+    },
+    {
+      "path": "四级真题/2019.12/真题Word/2019年12月四级真题第2套.docx",
+      "aliases": [],
+      "sha": "0ab96398876ff43afd1f45ad3ccbebb1a8278d69",
+      "size": 46691,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%9B%9B%E7%BA%A7%E7%9C%9F%E9%A2%98/2019.12/%E7%9C%9F%E9%A2%98Word/2019%E5%B9%B412%E6%9C%88%E5%9B%9B%E7%BA%A7%E7%9C%9F%E9%A2%98%E7%AC%AC2%E5%A5%97.docx"
+    },
+    {
+      "path": "四级真题/2019.12/真题Word/2019年12月四级真题第3套.docx",
+      "aliases": [],
+      "sha": "67ebed5b63a9b078e190315e54496c022ffb61d7",
+      "size": 41684,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%9B%9B%E7%BA%A7%E7%9C%9F%E9%A2%98/2019.12/%E7%9C%9F%E9%A2%98Word/2019%E5%B9%B412%E6%9C%88%E5%9B%9B%E7%BA%A7%E7%9C%9F%E9%A2%98%E7%AC%AC3%E5%A5%97.docx"
+    },
+    {
+      "path": "四级真题/2019.12/答案解析/2019.12英语四级解析第1套.pdf",
+      "aliases": [],
+      "sha": "620aa1ac89447d785d06322efcd781046e9a8f3a",
+      "size": 5927256,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%9B%9B%E7%BA%A7%E7%9C%9F%E9%A2%98/2019.12/%E7%AD%94%E6%A1%88%E8%A7%A3%E6%9E%90/2019.12%E8%8B%B1%E8%AF%AD%E5%9B%9B%E7%BA%A7%E8%A7%A3%E6%9E%90%E7%AC%AC1%E5%A5%97.pdf"
+    },
+    {
+      "path": "四级真题/2019.12/答案解析/2019.12英语四级解析第2套.pdf",
+      "aliases": [],
+      "sha": "0530bf6d0bd416f5a71e2bd2cf6e353a7f1f4295",
+      "size": 4955311,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%9B%9B%E7%BA%A7%E7%9C%9F%E9%A2%98/2019.12/%E7%AD%94%E6%A1%88%E8%A7%A3%E6%9E%90/2019.12%E8%8B%B1%E8%AF%AD%E5%9B%9B%E7%BA%A7%E8%A7%A3%E6%9E%90%E7%AC%AC2%E5%A5%97.pdf"
+    },
+    {
+      "path": "四级真题/2019.12/答案解析/2019.12英语四级解析第3套.pdf",
+      "aliases": [],
+      "sha": "ed40fe008cd12f8ef06b940c67013fb368d006af",
+      "size": 3571869,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%9B%9B%E7%BA%A7%E7%9C%9F%E9%A2%98/2019.12/%E7%AD%94%E6%A1%88%E8%A7%A3%E6%9E%90/2019.12%E8%8B%B1%E8%AF%AD%E5%9B%9B%E7%BA%A7%E8%A7%A3%E6%9E%90%E7%AC%AC3%E5%A5%97.pdf"
+    },
+    {
+      "path": "四级真题/2020.07/真题PDF/cet4_2020_07_1.pdf",
+      "aliases": [],
+      "sha": "46aa0368cb82acf8172e8829f6c88d7fae45ee77",
+      "size": 2038975,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%9B%9B%E7%BA%A7%E7%9C%9F%E9%A2%98/2020.07/%E7%9C%9F%E9%A2%98PDF/cet4_2020_07_1.pdf"
+    },
+    {
+      "path": "四级真题/2020.07/答案解析/cet4_2020_07_1_ans.pdf",
+      "aliases": [],
+      "sha": "7fd215bb0d998b89c25a40da3b3052fecc107e4a",
+      "size": 2515829,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%9B%9B%E7%BA%A7%E7%9C%9F%E9%A2%98/2020.07/%E7%AD%94%E6%A1%88%E8%A7%A3%E6%9E%90/cet4_2020_07_1_ans.pdf"
+    },
+    {
+      "path": "四级真题/2020.09/真题PDF/cet4_2020_09_1.pdf",
+      "aliases": [],
+      "sha": "93506c9a192ed8161e2e00dde8be023454fa56e2",
+      "size": 1519997,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%9B%9B%E7%BA%A7%E7%9C%9F%E9%A2%98/2020.09/%E7%9C%9F%E9%A2%98PDF/cet4_2020_09_1.pdf"
+    },
+    {
+      "path": "四级真题/2020.09/真题PDF/cet4_2020_09_2.pdf",
+      "aliases": [],
+      "sha": "547a32b1c2a40c205ceb988e7d86178edc17adf0",
+      "size": 1165692,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%9B%9B%E7%BA%A7%E7%9C%9F%E9%A2%98/2020.09/%E7%9C%9F%E9%A2%98PDF/cet4_2020_09_2.pdf"
+    },
+    {
+      "path": "四级真题/2020.09/真题PDF/cet4_2020_09_3.pdf",
+      "aliases": [],
+      "sha": "51a0f6a0c25d64e5288a230754c098c45338f452",
+      "size": 466925,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%9B%9B%E7%BA%A7%E7%9C%9F%E9%A2%98/2020.09/%E7%9C%9F%E9%A2%98PDF/cet4_2020_09_3.pdf"
+    },
+    {
+      "path": "四级真题/2020.09/答案解析/cet4_2020_09_1_ans.pdf",
+      "aliases": [],
+      "sha": "24f0a70091448366702e45da59a2a0a49ae1a72a",
+      "size": 3385193,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%9B%9B%E7%BA%A7%E7%9C%9F%E9%A2%98/2020.09/%E7%AD%94%E6%A1%88%E8%A7%A3%E6%9E%90/cet4_2020_09_1_ans.pdf"
+    },
+    {
+      "path": "四级真题/2020.09/答案解析/cet4_2020_09_2_ans.pdf",
+      "aliases": [],
+      "sha": "a1e47fb2b63d5f3f4965d902bb582e565a062d25",
+      "size": 2476934,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%9B%9B%E7%BA%A7%E7%9C%9F%E9%A2%98/2020.09/%E7%AD%94%E6%A1%88%E8%A7%A3%E6%9E%90/cet4_2020_09_2_ans.pdf"
+    },
+    {
+      "path": "四级真题/2020.12/真题PDF/cet4_2020_12_1.pdf",
+      "aliases": [],
+      "sha": "20f30d614ecae9e6bc57fde7a91d8582a7827e69",
+      "size": 2784224,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%9B%9B%E7%BA%A7%E7%9C%9F%E9%A2%98/2020.12/%E7%9C%9F%E9%A2%98PDF/cet4_2020_12_1.pdf"
+    },
+    {
+      "path": "四级真题/2020.12/真题PDF/cet4_2020_12_2.pdf",
+      "aliases": [],
+      "sha": "31bcf7cfa2f746a39cc082fa72fae42281fb2f37",
+      "size": 2877932,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%9B%9B%E7%BA%A7%E7%9C%9F%E9%A2%98/2020.12/%E7%9C%9F%E9%A2%98PDF/cet4_2020_12_2.pdf"
+    },
+    {
+      "path": "四级真题/2020.12/真题PDF/cet4_2020_12_3.pdf",
+      "aliases": [],
+      "sha": "b4ea88bfb5a7706c96aa22f7e976df94f809b01b",
+      "size": 2116394,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%9B%9B%E7%BA%A7%E7%9C%9F%E9%A2%98/2020.12/%E7%9C%9F%E9%A2%98PDF/cet4_2020_12_3.pdf"
+    },
+    {
+      "path": "四级真题/2020.12/答案解析/cet4_2020_12_1_ans.pdf",
+      "aliases": [],
+      "sha": "11f6f8214b5075b2c5f6477522fa39e7b5e559d2",
+      "size": 5310285,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%9B%9B%E7%BA%A7%E7%9C%9F%E9%A2%98/2020.12/%E7%AD%94%E6%A1%88%E8%A7%A3%E6%9E%90/cet4_2020_12_1_ans.pdf"
+    },
+    {
+      "path": "四级真题/2020.12/答案解析/cet4_2020_12_2_ans.pdf",
+      "aliases": [],
+      "sha": "5931384f44de3af51cbcaecc04066e2e963e075a",
+      "size": 5094189,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%9B%9B%E7%BA%A7%E7%9C%9F%E9%A2%98/2020.12/%E7%AD%94%E6%A1%88%E8%A7%A3%E6%9E%90/cet4_2020_12_2_ans.pdf"
+    },
+    {
+      "path": "四级真题/2020.12/答案解析/cet4_2020_12_3_ans.pdf",
+      "aliases": [],
+      "sha": "0185f31fdffbeec5cfb60b39bb7c1bdc27a6ff88",
+      "size": 3677432,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%9B%9B%E7%BA%A7%E7%9C%9F%E9%A2%98/2020.12/%E7%AD%94%E6%A1%88%E8%A7%A3%E6%9E%90/cet4_2020_12_3_ans.pdf"
+    },
+    {
+      "path": "四级真题/2021.06/真题PDF/cet4_2021_06_1.pdf",
+      "aliases": [],
+      "sha": "386e1096ba48a663cc232b07e0ea29335113b57c",
+      "size": 704512,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%9B%9B%E7%BA%A7%E7%9C%9F%E9%A2%98/2021.06/%E7%9C%9F%E9%A2%98PDF/cet4_2021_06_1.pdf"
+    },
+    {
+      "path": "四级真题/2021.06/真题PDF/cet4_2021_06_2.pdf",
+      "aliases": [],
+      "sha": "dc6b4df6558fb35a68f63caab77270de99713b7e",
+      "size": 849021,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%9B%9B%E7%BA%A7%E7%9C%9F%E9%A2%98/2021.06/%E7%9C%9F%E9%A2%98PDF/cet4_2021_06_2.pdf"
+    },
+    {
+      "path": "四级真题/2021.06/真题PDF/cet4_2021_06_3.pdf",
+      "aliases": [],
+      "sha": "08892fb4c0b63302936b8ead98d84e566d8bb33f",
+      "size": 865922,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%9B%9B%E7%BA%A7%E7%9C%9F%E9%A2%98/2021.06/%E7%9C%9F%E9%A2%98PDF/cet4_2021_06_3.pdf"
+    },
+    {
+      "path": "四级真题/2021.06/答案解析/cet4_2021_06_1_ans.pdf",
+      "aliases": [],
+      "sha": "b59bf6dd2fc9c007e20f7f561634a3864f411cc0",
+      "size": 2762566,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%9B%9B%E7%BA%A7%E7%9C%9F%E9%A2%98/2021.06/%E7%AD%94%E6%A1%88%E8%A7%A3%E6%9E%90/cet4_2021_06_1_ans.pdf"
+    },
+    {
+      "path": "四级真题/2021.06/答案解析/cet4_2021_06_2_ans.pdf",
+      "aliases": [],
+      "sha": "cc26e9afc4e29739da84e77be9bfc5d6bfcb6ed1",
+      "size": 2857811,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%9B%9B%E7%BA%A7%E7%9C%9F%E9%A2%98/2021.06/%E7%AD%94%E6%A1%88%E8%A7%A3%E6%9E%90/cet4_2021_06_2_ans.pdf"
+    },
+    {
+      "path": "四级真题/2021.06/答案解析/cet4_2021_06_3_ans.pdf",
+      "aliases": [],
+      "sha": "01aaf99034d43b71f60359ca765595209eea746a",
+      "size": 1918667,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%9B%9B%E7%BA%A7%E7%9C%9F%E9%A2%98/2021.06/%E7%AD%94%E6%A1%88%E8%A7%A3%E6%9E%90/cet4_2021_06_3_ans.pdf"
+    },
+    {
+      "path": "四级真题/2021.12/真题PDF/cet4_2021_12_1.pdf",
+      "aliases": [],
+      "sha": "43707ff3f23e766970194606ce6ddea139deefce",
+      "size": 1875047,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%9B%9B%E7%BA%A7%E7%9C%9F%E9%A2%98/2021.12/%E7%9C%9F%E9%A2%98PDF/cet4_2021_12_1.pdf"
+    },
+    {
+      "path": "四级真题/2021.12/真题PDF/cet4_2021_12_2.pdf",
+      "aliases": [],
+      "sha": "0b39a42706b33160ac4fdda023cd09a8224fb7be",
+      "size": 1867991,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%9B%9B%E7%BA%A7%E7%9C%9F%E9%A2%98/2021.12/%E7%9C%9F%E9%A2%98PDF/cet4_2021_12_2.pdf"
+    },
+    {
+      "path": "四级真题/2021.12/真题PDF/cet4_2021_12_3.pdf",
+      "aliases": [],
+      "sha": "b2ae8037c19daa1edf57b46225fc06ce1af6968d",
+      "size": 1470274,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%9B%9B%E7%BA%A7%E7%9C%9F%E9%A2%98/2021.12/%E7%9C%9F%E9%A2%98PDF/cet4_2021_12_3.pdf"
+    },
+    {
+      "path": "四级真题/2021.12/答案解析/cet4_2021_12_1_ans.pdf",
+      "aliases": [],
+      "sha": "749c88d3ade96b700347474138515fd76372ec97",
+      "size": 12333740,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%9B%9B%E7%BA%A7%E7%9C%9F%E9%A2%98/2021.12/%E7%AD%94%E6%A1%88%E8%A7%A3%E6%9E%90/cet4_2021_12_1_ans.pdf"
+    },
+    {
+      "path": "四级真题/2021.12/答案解析/cet4_2021_12_2_ans.pdf",
+      "aliases": [],
+      "sha": "d0bec31043273f2dde47f52e4afa578497476539",
+      "size": 13268868,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%9B%9B%E7%BA%A7%E7%9C%9F%E9%A2%98/2021.12/%E7%AD%94%E6%A1%88%E8%A7%A3%E6%9E%90/cet4_2021_12_2_ans.pdf"
+    },
+    {
+      "path": "四级真题/2021.12/答案解析/cet4_2021_12_3_ans.pdf",
+      "aliases": [],
+      "sha": "8a3742906f2dbdd792b5d5a118e8c99eff1e5b28",
+      "size": 10073380,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%9B%9B%E7%BA%A7%E7%9C%9F%E9%A2%98/2021.12/%E7%AD%94%E6%A1%88%E8%A7%A3%E6%9E%90/cet4_2021_12_3_ans.pdf"
+    },
+    {
+      "path": "四级真题/2022.06/真题PDF/cet4_2022_06_1.pdf",
+      "aliases": [],
+      "sha": "06ca635d7b453c975be92489d0faf70a226e815f",
+      "size": 1661396,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%9B%9B%E7%BA%A7%E7%9C%9F%E9%A2%98/2022.06/%E7%9C%9F%E9%A2%98PDF/cet4_2022_06_1.pdf"
+    },
+    {
+      "path": "四级真题/2022.06/真题PDF/cet4_2022_06_2.pdf",
+      "aliases": [],
+      "sha": "bfea887ff4618d4d4369bbb8cc62f44fbea52bde",
+      "size": 1272497,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%9B%9B%E7%BA%A7%E7%9C%9F%E9%A2%98/2022.06/%E7%9C%9F%E9%A2%98PDF/cet4_2022_06_2.pdf"
+    },
+    {
+      "path": "四级真题/2022.06/真题PDF/cet4_2022_06_3.pdf",
+      "aliases": [],
+      "sha": "9e0748e7a2b9e8357e53520ff03c38973ac3b87d",
+      "size": 238114,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%9B%9B%E7%BA%A7%E7%9C%9F%E9%A2%98/2022.06/%E7%9C%9F%E9%A2%98PDF/cet4_2022_06_3.pdf"
+    },
+    {
+      "path": "四级真题/2022.06/答案解析/cet4_2022_06_1_ans.pdf",
+      "aliases": [],
+      "sha": "ba46d8224990acd0800f8912705e148bf2ae81a2",
+      "size": 3692216,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%9B%9B%E7%BA%A7%E7%9C%9F%E9%A2%98/2022.06/%E7%AD%94%E6%A1%88%E8%A7%A3%E6%9E%90/cet4_2022_06_1_ans.pdf"
+    },
+    {
+      "path": "四级真题/2022.06/答案解析/cet4_2022_06_2_ans.pdf",
+      "aliases": [],
+      "sha": "bcdd481ba25555cfd9858b2c7d75cbaeb42a2ceb",
+      "size": 2629698,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%9B%9B%E7%BA%A7%E7%9C%9F%E9%A2%98/2022.06/%E7%AD%94%E6%A1%88%E8%A7%A3%E6%9E%90/cet4_2022_06_2_ans.pdf"
+    },
+    {
+      "path": "四级真题/2022.06/答案解析/cet4_2022_06_3_ans.pdf",
+      "aliases": [],
+      "sha": "e6c01af69be101702480b5da34d3e5597acb0e60",
+      "size": 381793,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%9B%9B%E7%BA%A7%E7%9C%9F%E9%A2%98/2022.06/%E7%AD%94%E6%A1%88%E8%A7%A3%E6%9E%90/cet4_2022_06_3_ans.pdf"
+    },
+    {
+      "path": "四级真题/2022.09/真题PDF/cet4_2022_09_1.pdf",
+      "aliases": [],
+      "sha": "d37739955d42d8ed70725efc66bc77f2b9bb5708",
+      "size": 2335748,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%9B%9B%E7%BA%A7%E7%9C%9F%E9%A2%98/2022.09/%E7%9C%9F%E9%A2%98PDF/cet4_2022_09_1.pdf"
+    },
+    {
+      "path": "四级真题/2022.09/真题PDF/cet4_2022_09_2-3.pdf",
+      "aliases": [],
+      "sha": "55fb915ea09ec424f0b47c26809ff46dc92b362c",
+      "size": 542719,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%9B%9B%E7%BA%A7%E7%9C%9F%E9%A2%98/2022.09/%E7%9C%9F%E9%A2%98PDF/cet4_2022_09_2-3.pdf"
+    },
+    {
+      "path": "四级真题/2022.09/答案解析/cet4_2022_09_1_ans.pdf",
+      "aliases": [],
+      "sha": "9a0461029321df93b93331339fb829fdd5084118",
+      "size": 3321580,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%9B%9B%E7%BA%A7%E7%9C%9F%E9%A2%98/2022.09/%E7%AD%94%E6%A1%88%E8%A7%A3%E6%9E%90/cet4_2022_09_1_ans.pdf"
+    },
+    {
+      "path": "四级真题/2022.09/答案解析/cet4_2022_09_2-3_ans.pdf",
+      "aliases": [],
+      "sha": "371bfffa511567a1f9883cec4eb9bf2ca45803e7",
+      "size": 556687,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%9B%9B%E7%BA%A7%E7%9C%9F%E9%A2%98/2022.09/%E7%AD%94%E6%A1%88%E8%A7%A3%E6%9E%90/cet4_2022_09_2-3_ans.pdf"
+    },
+    {
+      "path": "四级真题/2022.12/真题PDF/cet4_2022_12_1.pdf",
+      "aliases": [],
+      "sha": "9c0fe2caeaa664d84725fce474636a924dec0fca",
+      "size": 1616535,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%9B%9B%E7%BA%A7%E7%9C%9F%E9%A2%98/2022.12/%E7%9C%9F%E9%A2%98PDF/cet4_2022_12_1.pdf"
+    },
+    {
+      "path": "四级真题/2022.12/真题PDF/cet4_2022_12_2.pdf",
+      "aliases": [],
+      "sha": "e9f8bea11a831b2939ca179ff5848d80a02382bc",
+      "size": 1560469,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%9B%9B%E7%BA%A7%E7%9C%9F%E9%A2%98/2022.12/%E7%9C%9F%E9%A2%98PDF/cet4_2022_12_2.pdf"
+    },
+    {
+      "path": "四级真题/2022.12/真题PDF/cet4_2022_12_3.pdf",
+      "aliases": [],
+      "sha": "2e324416308c77ef1e7fb42280b2962278b1e675",
+      "size": 1252496,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%9B%9B%E7%BA%A7%E7%9C%9F%E9%A2%98/2022.12/%E7%9C%9F%E9%A2%98PDF/cet4_2022_12_3.pdf"
+    },
+    {
+      "path": "四级真题/2022.12/答案解析/cet4_2022_12_1_ans.pdf",
+      "aliases": [],
+      "sha": "874aa97fdaadf9b1173cdfc9df6c179ba0c7b65b",
+      "size": 3467422,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%9B%9B%E7%BA%A7%E7%9C%9F%E9%A2%98/2022.12/%E7%AD%94%E6%A1%88%E8%A7%A3%E6%9E%90/cet4_2022_12_1_ans.pdf"
+    },
+    {
+      "path": "四级真题/2022.12/答案解析/cet4_2022_12_2_ans.pdf",
+      "aliases": [],
+      "sha": "da35a553ebba1fd49301cc8816857c3933eab909",
+      "size": 3402816,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%9B%9B%E7%BA%A7%E7%9C%9F%E9%A2%98/2022.12/%E7%AD%94%E6%A1%88%E8%A7%A3%E6%9E%90/cet4_2022_12_2_ans.pdf"
+    },
+    {
+      "path": "四级真题/2022.12/答案解析/cet4_2022_12_3_ans.pdf",
+      "aliases": [],
+      "sha": "36e8a8f48d17604c4ac880d8211ddd9a3d3080e6",
+      "size": 2610477,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%9B%9B%E7%BA%A7%E7%9C%9F%E9%A2%98/2022.12/%E7%AD%94%E6%A1%88%E8%A7%A3%E6%9E%90/cet4_2022_12_3_ans.pdf"
+    },
+    {
+      "path": "四级真题/2023.03/真题PDF/cet4_2023_03_1.pdf",
+      "aliases": [],
+      "sha": "28282fc27135e2b930abe157b7a262e3f82e0123",
+      "size": 1806114,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%9B%9B%E7%BA%A7%E7%9C%9F%E9%A2%98/2023.03/%E7%9C%9F%E9%A2%98PDF/cet4_2023_03_1.pdf"
+    },
+    {
+      "path": "四级真题/2023.03/真题PDF/cet4_2023_03_2-3.pdf",
+      "aliases": [],
+      "sha": "482407f4fc4f4d7f71271aece6e4773e5f39a2e3",
+      "size": 483546,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%9B%9B%E7%BA%A7%E7%9C%9F%E9%A2%98/2023.03/%E7%9C%9F%E9%A2%98PDF/cet4_2023_03_2-3.pdf"
+    },
+    {
+      "path": "四级真题/2023.03/答案解析/cet4_2023_03_1_ans.pdf",
+      "aliases": [],
+      "sha": "058cbeb8079f0d20091f74c9a4d03bbb65d25348",
+      "size": 3183811,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%9B%9B%E7%BA%A7%E7%9C%9F%E9%A2%98/2023.03/%E7%AD%94%E6%A1%88%E8%A7%A3%E6%9E%90/cet4_2023_03_1_ans.pdf"
+    },
+    {
+      "path": "四级真题/2023.03/答案解析/cet4_2023_03_2-3_ans.pdf",
+      "aliases": [],
+      "sha": "97b40751fb5834b26b07cdca958f117e7d42795a",
+      "size": 801950,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%9B%9B%E7%BA%A7%E7%9C%9F%E9%A2%98/2023.03/%E7%AD%94%E6%A1%88%E8%A7%A3%E6%9E%90/cet4_2023_03_2-3_ans.pdf"
+    },
+    {
+      "path": "四级真题/2023.06/真题PDF/2023年6月第1套英语四级真题.pdf",
+      "aliases": [],
+      "sha": "292e985fb634e49117ee2d246bc56ca137ff701c",
+      "size": 2933516,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%9B%9B%E7%BA%A7%E7%9C%9F%E9%A2%98/2023.06/%E7%9C%9F%E9%A2%98PDF/2023%E5%B9%B46%E6%9C%88%E7%AC%AC1%E5%A5%97%E8%8B%B1%E8%AF%AD%E5%9B%9B%E7%BA%A7%E7%9C%9F%E9%A2%98.pdf"
+    },
+    {
+      "path": "四级真题/2023.06/真题PDF/2023年6月第2套英语四级真题.pdf",
+      "aliases": [],
+      "sha": "bb68473e4c6ada2bb1ad54418edb32c434b6efed",
+      "size": 2880591,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%9B%9B%E7%BA%A7%E7%9C%9F%E9%A2%98/2023.06/%E7%9C%9F%E9%A2%98PDF/2023%E5%B9%B46%E6%9C%88%E7%AC%AC2%E5%A5%97%E8%8B%B1%E8%AF%AD%E5%9B%9B%E7%BA%A7%E7%9C%9F%E9%A2%98.pdf"
+    },
+    {
+      "path": "四级真题/2023.06/真题PDF/2023年6月第3套英语四级真题.pdf",
+      "aliases": [],
+      "sha": "3ae3dc94d4f54a1cbecb92e877976c34bd24543c",
+      "size": 2384358,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%9B%9B%E7%BA%A7%E7%9C%9F%E9%A2%98/2023.06/%E7%9C%9F%E9%A2%98PDF/2023%E5%B9%B46%E6%9C%88%E7%AC%AC3%E5%A5%97%E8%8B%B1%E8%AF%AD%E5%9B%9B%E7%BA%A7%E7%9C%9F%E9%A2%98.pdf"
+    },
+    {
+      "path": "四级真题/2023.06/真题PDF/cet4_2023_06_1.pdf",
+      "aliases": [],
+      "sha": "2a005a641ff76297c2d976eb8aedecb7fce97427",
+      "size": 1557361,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%9B%9B%E7%BA%A7%E7%9C%9F%E9%A2%98/2023.06/%E7%9C%9F%E9%A2%98PDF/cet4_2023_06_1.pdf"
+    },
+    {
+      "path": "四级真题/2023.06/真题PDF/cet4_2023_06_2.pdf",
+      "aliases": [],
+      "sha": "b86652db9eb890bda8b3723ab942992fb79d80d0",
+      "size": 1545271,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%9B%9B%E7%BA%A7%E7%9C%9F%E9%A2%98/2023.06/%E7%9C%9F%E9%A2%98PDF/cet4_2023_06_2.pdf"
+    },
+    {
+      "path": "四级真题/2023.06/真题PDF/cet4_2023_06_3.pdf",
+      "aliases": [],
+      "sha": "9550c073c82c00e539e0e9d5dedd9773875484eb",
+      "size": 1193766,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%9B%9B%E7%BA%A7%E7%9C%9F%E9%A2%98/2023.06/%E7%9C%9F%E9%A2%98PDF/cet4_2023_06_3.pdf"
+    },
+    {
+      "path": "四级真题/2023.06/答案解析/2023年6月第1套英语四级真题解析.pdf",
+      "aliases": [],
+      "sha": "de382c5639a1bb3147d5533272da5a332e1fb121",
+      "size": 7056193,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%9B%9B%E7%BA%A7%E7%9C%9F%E9%A2%98/2023.06/%E7%AD%94%E6%A1%88%E8%A7%A3%E6%9E%90/2023%E5%B9%B46%E6%9C%88%E7%AC%AC1%E5%A5%97%E8%8B%B1%E8%AF%AD%E5%9B%9B%E7%BA%A7%E7%9C%9F%E9%A2%98%E8%A7%A3%E6%9E%90.pdf"
+    },
+    {
+      "path": "四级真题/2023.06/答案解析/2023年6月第2套英语四级真题解析.pdf",
+      "aliases": [],
+      "sha": "534b56f057fe3a5dc650b1c350572a181bc4cde7",
+      "size": 7329034,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%9B%9B%E7%BA%A7%E7%9C%9F%E9%A2%98/2023.06/%E7%AD%94%E6%A1%88%E8%A7%A3%E6%9E%90/2023%E5%B9%B46%E6%9C%88%E7%AC%AC2%E5%A5%97%E8%8B%B1%E8%AF%AD%E5%9B%9B%E7%BA%A7%E7%9C%9F%E9%A2%98%E8%A7%A3%E6%9E%90.pdf"
+    },
+    {
+      "path": "四级真题/2023.06/答案解析/2023年6月第3套英语四级真题解析.pdf",
+      "aliases": [],
+      "sha": "e6e33652b89cf272a2f5111f99b4bacbbb2120f1",
+      "size": 4600665,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%9B%9B%E7%BA%A7%E7%9C%9F%E9%A2%98/2023.06/%E7%AD%94%E6%A1%88%E8%A7%A3%E6%9E%90/2023%E5%B9%B46%E6%9C%88%E7%AC%AC3%E5%A5%97%E8%8B%B1%E8%AF%AD%E5%9B%9B%E7%BA%A7%E7%9C%9F%E9%A2%98%E8%A7%A3%E6%9E%90.pdf"
+    },
+    {
+      "path": "四级真题/2023.06/答案解析/cet4_2023_06_1_ans.pdf",
+      "aliases": [],
+      "sha": "863255942cda8c28da6746d34bd6a8b0c28acd98",
+      "size": 3478846,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%9B%9B%E7%BA%A7%E7%9C%9F%E9%A2%98/2023.06/%E7%AD%94%E6%A1%88%E8%A7%A3%E6%9E%90/cet4_2023_06_1_ans.pdf"
+    },
+    {
+      "path": "四级真题/2023.06/答案解析/cet4_2023_06_2_ans.pdf",
+      "aliases": [],
+      "sha": "f8e8f70ca2512355a8e89f64cf1937adbf1450b7",
+      "size": 3609535,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%9B%9B%E7%BA%A7%E7%9C%9F%E9%A2%98/2023.06/%E7%AD%94%E6%A1%88%E8%A7%A3%E6%9E%90/cet4_2023_06_2_ans.pdf"
+    },
+    {
+      "path": "四级真题/2023.06/答案解析/cet4_2023_06_3_ans.pdf",
+      "aliases": [],
+      "sha": "5025e789eaaf1df1b3d58aa8822ccc03e25e250b",
+      "size": 2268493,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%9B%9B%E7%BA%A7%E7%9C%9F%E9%A2%98/2023.06/%E7%AD%94%E6%A1%88%E8%A7%A3%E6%9E%90/cet4_2023_06_3_ans.pdf"
+    },
+    {
+      "path": "四级真题/2023.12/真题PDF/2023.12四级真题第1套【可复制可检索】.pdf",
+      "aliases": [],
+      "sha": "7f30bf21656d68e89d8b4896cc714d7fccfb885a",
+      "size": 13147157,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%9B%9B%E7%BA%A7%E7%9C%9F%E9%A2%98/2023.12/%E7%9C%9F%E9%A2%98PDF/2023.12%E5%9B%9B%E7%BA%A7%E7%9C%9F%E9%A2%98%E7%AC%AC1%E5%A5%97%E3%80%90%E5%8F%AF%E5%A4%8D%E5%88%B6%E5%8F%AF%E6%A3%80%E7%B4%A2%E3%80%91.pdf"
+    },
+    {
+      "path": "四级真题/2023.12/真题PDF/2023.12四级真题第2套【可复制可检索】.pdf",
+      "aliases": [],
+      "sha": "da7ab17a4743a93dc593247eb339286162629358",
+      "size": 11741593,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%9B%9B%E7%BA%A7%E7%9C%9F%E9%A2%98/2023.12/%E7%9C%9F%E9%A2%98PDF/2023.12%E5%9B%9B%E7%BA%A7%E7%9C%9F%E9%A2%98%E7%AC%AC2%E5%A5%97%E3%80%90%E5%8F%AF%E5%A4%8D%E5%88%B6%E5%8F%AF%E6%A3%80%E7%B4%A2%E3%80%91.pdf"
+    },
+    {
+      "path": "四级真题/2023.12/真题PDF/2023.12四级真题第3套【可复制可检索】.pdf",
+      "aliases": [],
+      "sha": "cae5574c954816e01578639163c9ebf08ce2a220",
+      "size": 8659357,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%9B%9B%E7%BA%A7%E7%9C%9F%E9%A2%98/2023.12/%E7%9C%9F%E9%A2%98PDF/2023.12%E5%9B%9B%E7%BA%A7%E7%9C%9F%E9%A2%98%E7%AC%AC3%E5%A5%97%E3%80%90%E5%8F%AF%E5%A4%8D%E5%88%B6%E5%8F%AF%E6%A3%80%E7%B4%A2%E3%80%91.pdf"
+    },
+    {
+      "path": "四级真题/2023.12/真题PDF/cet4_2023_12_1.pdf",
+      "aliases": [],
+      "sha": "548fa782c5728fc65e6c6f202935d996eaa08c2f",
+      "size": 1530495,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%9B%9B%E7%BA%A7%E7%9C%9F%E9%A2%98/2023.12/%E7%9C%9F%E9%A2%98PDF/cet4_2023_12_1.pdf"
+    },
+    {
+      "path": "四级真题/2023.12/真题PDF/cet4_2023_12_2.pdf",
+      "aliases": [],
+      "sha": "3d66d0e4f569a6bf20b650a2cad31563d9bcd104",
+      "size": 1473673,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%9B%9B%E7%BA%A7%E7%9C%9F%E9%A2%98/2023.12/%E7%9C%9F%E9%A2%98PDF/cet4_2023_12_2.pdf"
+    },
+    {
+      "path": "四级真题/2023.12/真题PDF/cet4_2023_12_3.pdf",
+      "aliases": [],
+      "sha": "f2cbc74ef95b0d04ea322cc23d088d7c4b8270f3",
+      "size": 1128404,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%9B%9B%E7%BA%A7%E7%9C%9F%E9%A2%98/2023.12/%E7%9C%9F%E9%A2%98PDF/cet4_2023_12_3.pdf"
+    },
+    {
+      "path": "四级真题/2023.12/答案解析/2023.12英语四级解析第1套.pdf",
+      "aliases": [],
+      "sha": "d0b032c3d293620c0db4929f9fb443411eb19f70",
+      "size": 35545440,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%9B%9B%E7%BA%A7%E7%9C%9F%E9%A2%98/2023.12/%E7%AD%94%E6%A1%88%E8%A7%A3%E6%9E%90/2023.12%E8%8B%B1%E8%AF%AD%E5%9B%9B%E7%BA%A7%E8%A7%A3%E6%9E%90%E7%AC%AC1%E5%A5%97.pdf"
+    },
+    {
+      "path": "四级真题/2023.12/答案解析/2023.12英语四级解析第2套.pdf",
+      "aliases": [],
+      "sha": "7462372847211b2a66a951b25f2bbb2fda2fa490",
+      "size": 34054743,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%9B%9B%E7%BA%A7%E7%9C%9F%E9%A2%98/2023.12/%E7%AD%94%E6%A1%88%E8%A7%A3%E6%9E%90/2023.12%E8%8B%B1%E8%AF%AD%E5%9B%9B%E7%BA%A7%E8%A7%A3%E6%9E%90%E7%AC%AC2%E5%A5%97.pdf"
+    },
+    {
+      "path": "四级真题/2023.12/答案解析/2023.12英语四级解析第3套.pdf",
+      "aliases": [],
+      "sha": "79a90707be211d97d3e4610d8cfdc5ea0de21401",
+      "size": 22864637,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%9B%9B%E7%BA%A7%E7%9C%9F%E9%A2%98/2023.12/%E7%AD%94%E6%A1%88%E8%A7%A3%E6%9E%90/2023.12%E8%8B%B1%E8%AF%AD%E5%9B%9B%E7%BA%A7%E8%A7%A3%E6%9E%90%E7%AC%AC3%E5%A5%97.pdf"
+    },
+    {
+      "path": "四级真题/2023.12/答案解析/cet4_2023_12_1_ans.pdf",
+      "aliases": [],
+      "sha": "19b89fe8a356f5c3789aa66853bf7dc2c7d24806",
+      "size": 4121808,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%9B%9B%E7%BA%A7%E7%9C%9F%E9%A2%98/2023.12/%E7%AD%94%E6%A1%88%E8%A7%A3%E6%9E%90/cet4_2023_12_1_ans.pdf"
+    },
+    {
+      "path": "四级真题/2023.12/答案解析/cet4_2023_12_2_ans.pdf",
+      "aliases": [],
+      "sha": "d33df0a73a6903c1e8fd0999285ca78296bf3476",
+      "size": 4020950,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%9B%9B%E7%BA%A7%E7%9C%9F%E9%A2%98/2023.12/%E7%AD%94%E6%A1%88%E8%A7%A3%E6%9E%90/cet4_2023_12_2_ans.pdf"
+    },
+    {
+      "path": "四级真题/2023.12/答案解析/cet4_2023_12_3_ans.pdf",
+      "aliases": [],
+      "sha": "5f16dbb1c5c05bedb43700154a065514e6517077",
+      "size": 2391544,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%9B%9B%E7%BA%A7%E7%9C%9F%E9%A2%98/2023.12/%E7%AD%94%E6%A1%88%E8%A7%A3%E6%9E%90/cet4_2023_12_3_ans.pdf"
+    },
+    {
+      "path": "四级真题/2024.06/真题PDF/2024年06月大学英语四级考试真题（第1套）.pdf",
+      "aliases": [],
+      "sha": "8b9238c89428fe7edb5de61fa53c9bf87cb524ff",
+      "size": 633546,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%9B%9B%E7%BA%A7%E7%9C%9F%E9%A2%98/2024.06/%E7%9C%9F%E9%A2%98PDF/2024%E5%B9%B406%E6%9C%88%E5%A4%A7%E5%AD%A6%E8%8B%B1%E8%AF%AD%E5%9B%9B%E7%BA%A7%E8%80%83%E8%AF%95%E7%9C%9F%E9%A2%98%EF%BC%88%E7%AC%AC1%E5%A5%97%EF%BC%89.pdf"
+    },
+    {
+      "path": "四级真题/2024.06/真题PDF/2024年06月大学英语四级考试真题（第2套）.pdf",
+      "aliases": [],
+      "sha": "69052447e8b729eefbc75109c9d012e3c631575f",
+      "size": 636105,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%9B%9B%E7%BA%A7%E7%9C%9F%E9%A2%98/2024.06/%E7%9C%9F%E9%A2%98PDF/2024%E5%B9%B406%E6%9C%88%E5%A4%A7%E5%AD%A6%E8%8B%B1%E8%AF%AD%E5%9B%9B%E7%BA%A7%E8%80%83%E8%AF%95%E7%9C%9F%E9%A2%98%EF%BC%88%E7%AC%AC2%E5%A5%97%EF%BC%89.pdf"
+    },
+    {
+      "path": "四级真题/2024.06/真题PDF/2024年06月大学英语四级考试真题（第3套）.pdf",
+      "aliases": [],
+      "sha": "e775edb910d3a08b1f29b87e0240be7938d74a68",
+      "size": 714790,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%9B%9B%E7%BA%A7%E7%9C%9F%E9%A2%98/2024.06/%E7%9C%9F%E9%A2%98PDF/2024%E5%B9%B406%E6%9C%88%E5%A4%A7%E5%AD%A6%E8%8B%B1%E8%AF%AD%E5%9B%9B%E7%BA%A7%E8%80%83%E8%AF%95%E7%9C%9F%E9%A2%98%EF%BC%88%E7%AC%AC3%E5%A5%97%EF%BC%89.pdf"
+    },
+    {
+      "path": "四级真题/2024.06/真题PDF/cet4_2024_06_1.pdf",
+      "aliases": [],
+      "sha": "3c336c042fb5db82ceed0a1a02cea7efbe5c69a1",
+      "size": 347606,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%9B%9B%E7%BA%A7%E7%9C%9F%E9%A2%98/2024.06/%E7%9C%9F%E9%A2%98PDF/cet4_2024_06_1.pdf"
+    },
+    {
+      "path": "四级真题/2024.06/真题PDF/cet4_2024_06_2.pdf",
+      "aliases": [],
+      "sha": "1ec8be3d8d31388c6016fe46b7ff7cc946477603",
+      "size": 346840,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%9B%9B%E7%BA%A7%E7%9C%9F%E9%A2%98/2024.06/%E7%9C%9F%E9%A2%98PDF/cet4_2024_06_2.pdf"
+    },
+    {
+      "path": "四级真题/2024.06/真题PDF/cet4_2024_06_3.pdf",
+      "aliases": [],
+      "sha": "0f1e359a942e604aae6cff44f8f878d5643ac0ad",
+      "size": 314753,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%9B%9B%E7%BA%A7%E7%9C%9F%E9%A2%98/2024.06/%E7%9C%9F%E9%A2%98PDF/cet4_2024_06_3.pdf"
+    },
+    {
+      "path": "四级真题/2024.06/答案解析/2024年06月四级考试真题答案速查（第1套）.pdf",
+      "aliases": [],
+      "sha": "1f872f05d27b78ec1883a074ffbbd74683155cd0",
+      "size": 343962,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%9B%9B%E7%BA%A7%E7%9C%9F%E9%A2%98/2024.06/%E7%AD%94%E6%A1%88%E8%A7%A3%E6%9E%90/2024%E5%B9%B406%E6%9C%88%E5%9B%9B%E7%BA%A7%E8%80%83%E8%AF%95%E7%9C%9F%E9%A2%98%E7%AD%94%E6%A1%88%E9%80%9F%E6%9F%A5%EF%BC%88%E7%AC%AC1%E5%A5%97%EF%BC%89.pdf"
+    },
+    {
+      "path": "四级真题/2024.06/答案解析/2024年06月四级考试真题答案速查（第2套）.pdf",
+      "aliases": [],
+      "sha": "934f86b3ac231ea2539a02cfdaed804d24aac0b2",
+      "size": 341885,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%9B%9B%E7%BA%A7%E7%9C%9F%E9%A2%98/2024.06/%E7%AD%94%E6%A1%88%E8%A7%A3%E6%9E%90/2024%E5%B9%B406%E6%9C%88%E5%9B%9B%E7%BA%A7%E8%80%83%E8%AF%95%E7%9C%9F%E9%A2%98%E7%AD%94%E6%A1%88%E9%80%9F%E6%9F%A5%EF%BC%88%E7%AC%AC2%E5%A5%97%EF%BC%89.pdf"
+    },
+    {
+      "path": "四级真题/2024.06/答案解析/2024年06月四级考试真题答案速查（第3套）.pdf",
+      "aliases": [],
+      "sha": "ff8dd883edeb5f4112a26b71592f070cd9287631",
+      "size": 323814,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%9B%9B%E7%BA%A7%E7%9C%9F%E9%A2%98/2024.06/%E7%AD%94%E6%A1%88%E8%A7%A3%E6%9E%90/2024%E5%B9%B406%E6%9C%88%E5%9B%9B%E7%BA%A7%E8%80%83%E8%AF%95%E7%9C%9F%E9%A2%98%E7%AD%94%E6%A1%88%E9%80%9F%E6%9F%A5%EF%BC%88%E7%AC%AC3%E5%A5%97%EF%BC%89.pdf"
+    },
+    {
+      "path": "四级真题/2024.06/答案解析/cet4_2024_06_1_ans.pdf",
+      "aliases": [],
+      "sha": "9536d630f5074a786d580b796e592364bb2d0b36",
+      "size": 3213851,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%9B%9B%E7%BA%A7%E7%9C%9F%E9%A2%98/2024.06/%E7%AD%94%E6%A1%88%E8%A7%A3%E6%9E%90/cet4_2024_06_1_ans.pdf"
+    },
+    {
+      "path": "四级真题/2024.06/答案解析/cet4_2024_06_2_ans.pdf",
+      "aliases": [],
+      "sha": "d3f382256c05ada386d1505440f255794f2d9217",
+      "size": 3042257,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%9B%9B%E7%BA%A7%E7%9C%9F%E9%A2%98/2024.06/%E7%AD%94%E6%A1%88%E8%A7%A3%E6%9E%90/cet4_2024_06_2_ans.pdf"
+    },
+    {
+      "path": "四级真题/2024.06/答案解析/cet4_2024_06_3_ans.pdf",
+      "aliases": [],
+      "sha": "0b35cfd6cf1c8b392ced1e3e08e4c4766d948d4a",
+      "size": 2041911,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%9B%9B%E7%BA%A7%E7%9C%9F%E9%A2%98/2024.06/%E7%AD%94%E6%A1%88%E8%A7%A3%E6%9E%90/cet4_2024_06_3_ans.pdf"
+    },
+    {
+      "path": "四级真题/2024.12/真题PDF/cet4_2024_12_1.pdf",
+      "aliases": [],
+      "sha": "5aed29cc006f8fdcf1e61411808f4c24453eb3c4",
+      "size": 368437,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%9B%9B%E7%BA%A7%E7%9C%9F%E9%A2%98/2024.12/%E7%9C%9F%E9%A2%98PDF/cet4_2024_12_1.pdf"
+    },
+    {
+      "path": "四级真题/2024.12/真题PDF/cet4_2024_12_2.pdf",
+      "aliases": [],
+      "sha": "58a32fb2ab460b3c875ef47e06919feae991444f",
+      "size": 342476,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%9B%9B%E7%BA%A7%E7%9C%9F%E9%A2%98/2024.12/%E7%9C%9F%E9%A2%98PDF/cet4_2024_12_2.pdf"
+    },
+    {
+      "path": "四级真题/2024.12/真题PDF/cet4_2024_12_3.pdf",
+      "aliases": [],
+      "sha": "c536548faf454d4c0b60ac0e189717df069f4da3",
+      "size": 310643,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%9B%9B%E7%BA%A7%E7%9C%9F%E9%A2%98/2024.12/%E7%9C%9F%E9%A2%98PDF/cet4_2024_12_3.pdf"
+    },
+    {
+      "path": "四级真题/2024.12/答案解析/2024年12月四级真题原卷及答案（第1套）.pdf",
+      "aliases": [],
+      "sha": "bc0b69f0dab5b9549ce4839018c9bfac9208bf62",
+      "size": 6268031,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%9B%9B%E7%BA%A7%E7%9C%9F%E9%A2%98/2024.12/%E7%AD%94%E6%A1%88%E8%A7%A3%E6%9E%90/2024%E5%B9%B412%E6%9C%88%E5%9B%9B%E7%BA%A7%E7%9C%9F%E9%A2%98%E5%8E%9F%E5%8D%B7%E5%8F%8A%E7%AD%94%E6%A1%88%EF%BC%88%E7%AC%AC1%E5%A5%97%EF%BC%89.pdf"
+    },
+    {
+      "path": "四级真题/2024.12/答案解析/2024年12月四级真题原卷及答案（第2套）.pdf",
+      "aliases": [],
+      "sha": "7a525b86c3b79cf27eb234f2f6fb9f193d1b5270",
+      "size": 6681639,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%9B%9B%E7%BA%A7%E7%9C%9F%E9%A2%98/2024.12/%E7%AD%94%E6%A1%88%E8%A7%A3%E6%9E%90/2024%E5%B9%B412%E6%9C%88%E5%9B%9B%E7%BA%A7%E7%9C%9F%E9%A2%98%E5%8E%9F%E5%8D%B7%E5%8F%8A%E7%AD%94%E6%A1%88%EF%BC%88%E7%AC%AC2%E5%A5%97%EF%BC%89.pdf"
+    },
+    {
+      "path": "四级真题/2024.12/答案解析/2024年12月四级真题原卷及答案（第3套）.pdf",
+      "aliases": [],
+      "sha": "b6e05ed48b61b4ba42b2e8c104d2ba4efcd316bf",
+      "size": 73285275,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%9B%9B%E7%BA%A7%E7%9C%9F%E9%A2%98/2024.12/%E7%AD%94%E6%A1%88%E8%A7%A3%E6%9E%90/2024%E5%B9%B412%E6%9C%88%E5%9B%9B%E7%BA%A7%E7%9C%9F%E9%A2%98%E5%8E%9F%E5%8D%B7%E5%8F%8A%E7%AD%94%E6%A1%88%EF%BC%88%E7%AC%AC3%E5%A5%97%EF%BC%89.pdf"
+    },
+    {
+      "path": "四级真题/2024.12/答案解析/cet4_2024_12_1_ans.pdf",
+      "aliases": [],
+      "sha": "61361e8e4634a104431471d94ccf218fc06f8d38",
+      "size": 4333246,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%9B%9B%E7%BA%A7%E7%9C%9F%E9%A2%98/2024.12/%E7%AD%94%E6%A1%88%E8%A7%A3%E6%9E%90/cet4_2024_12_1_ans.pdf"
+    },
+    {
+      "path": "四级真题/2024.12/答案解析/cet4_2024_12_2_ans.pdf",
+      "aliases": [],
+      "sha": "bcd7f946932eed4c3c1884a1c540ffeec282890b",
+      "size": 4598420,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%9B%9B%E7%BA%A7%E7%9C%9F%E9%A2%98/2024.12/%E7%AD%94%E6%A1%88%E8%A7%A3%E6%9E%90/cet4_2024_12_2_ans.pdf"
+    },
+    {
+      "path": "四级真题/2024.12/答案解析/cet4_2024_12_3_ans.pdf",
+      "aliases": [],
+      "sha": "0530d6bfee93cd48323dc8dde60e1baf5297f83b",
+      "size": 2634305,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%9B%9B%E7%BA%A7%E7%9C%9F%E9%A2%98/2024.12/%E7%AD%94%E6%A1%88%E8%A7%A3%E6%9E%90/cet4_2024_12_3_ans.pdf"
+    },
+    {
+      "path": "四级真题/2025.06/真题PDF/2025.06四级真题第1套.pdf",
+      "aliases": [],
+      "sha": "2acc5858679306e1f21f5302b9d83bcaedf1abfd",
+      "size": 23069767,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%9B%9B%E7%BA%A7%E7%9C%9F%E9%A2%98/2025.06/%E7%9C%9F%E9%A2%98PDF/2025.06%E5%9B%9B%E7%BA%A7%E7%9C%9F%E9%A2%98%E7%AC%AC1%E5%A5%97.pdf"
+    },
+    {
+      "path": "四级真题/2025.06/真题PDF/2025.06四级真题第2套.pdf",
+      "aliases": [],
+      "sha": "5297351e75e7fcf158ac0216e35962fbbff0bdf6",
+      "size": 22282403,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%9B%9B%E7%BA%A7%E7%9C%9F%E9%A2%98/2025.06/%E7%9C%9F%E9%A2%98PDF/2025.06%E5%9B%9B%E7%BA%A7%E7%9C%9F%E9%A2%98%E7%AC%AC2%E5%A5%97.pdf"
+    },
+    {
+      "path": "四级真题/2025.06/真题PDF/2025.06四级真题第3套.pdf",
+      "aliases": [],
+      "sha": "003f18c8f24cc8632a71706790fc6eaf18d42536",
+      "size": 16917096,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%9B%9B%E7%BA%A7%E7%9C%9F%E9%A2%98/2025.06/%E7%9C%9F%E9%A2%98PDF/2025.06%E5%9B%9B%E7%BA%A7%E7%9C%9F%E9%A2%98%E7%AC%AC3%E5%A5%97.pdf"
+    },
+    {
+      "path": "四级真题/2025.06/真题PDF/cet4_2025_06_1.pdf",
+      "aliases": [],
+      "sha": "e43298eb3fe61677156d2943d094261061f89e21",
+      "size": 366427,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%9B%9B%E7%BA%A7%E7%9C%9F%E9%A2%98/2025.06/%E7%9C%9F%E9%A2%98PDF/cet4_2025_06_1.pdf"
+    },
+    {
+      "path": "四级真题/2025.06/真题PDF/cet4_2025_06_2.pdf",
+      "aliases": [],
+      "sha": "29d0cfa33049c8a32d5511b42848693b0c462086",
+      "size": 347511,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%9B%9B%E7%BA%A7%E7%9C%9F%E9%A2%98/2025.06/%E7%9C%9F%E9%A2%98PDF/cet4_2025_06_2.pdf"
+    },
+    {
+      "path": "四级真题/2025.06/真题PDF/cet4_2025_06_3.pdf",
+      "aliases": [],
+      "sha": "70f56be432dd28a1e7f875dd6c0945dd6f42e203",
+      "size": 322504,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%9B%9B%E7%BA%A7%E7%9C%9F%E9%A2%98/2025.06/%E7%9C%9F%E9%A2%98PDF/cet4_2025_06_3.pdf"
+    },
+    {
+      "path": "四级真题/2025.06/答案解析/2025.06英语四级解析第1套.pdf",
+      "aliases": [],
+      "sha": "525561c2da19e284c4474d7d277613bfb90b4f6c",
+      "size": 15583087,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%9B%9B%E7%BA%A7%E7%9C%9F%E9%A2%98/2025.06/%E7%AD%94%E6%A1%88%E8%A7%A3%E6%9E%90/2025.06%E8%8B%B1%E8%AF%AD%E5%9B%9B%E7%BA%A7%E8%A7%A3%E6%9E%90%E7%AC%AC1%E5%A5%97.pdf"
+    },
+    {
+      "path": "四级真题/2025.06/答案解析/2025.06英语四级解析第2套.pdf",
+      "aliases": [],
+      "sha": "4a0825c1d92eed1815f21f65fc130d92eb25cffc",
+      "size": 15217732,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%9B%9B%E7%BA%A7%E7%9C%9F%E9%A2%98/2025.06/%E7%AD%94%E6%A1%88%E8%A7%A3%E6%9E%90/2025.06%E8%8B%B1%E8%AF%AD%E5%9B%9B%E7%BA%A7%E8%A7%A3%E6%9E%90%E7%AC%AC2%E5%A5%97.pdf"
+    },
+    {
+      "path": "四级真题/2025.06/答案解析/2025.06英语四级解析第3套.pdf",
+      "aliases": [],
+      "sha": "a226c2472108ef940163cec39aea8fd249a2895a",
+      "size": 9591428,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%9B%9B%E7%BA%A7%E7%9C%9F%E9%A2%98/2025.06/%E7%AD%94%E6%A1%88%E8%A7%A3%E6%9E%90/2025.06%E8%8B%B1%E8%AF%AD%E5%9B%9B%E7%BA%A7%E8%A7%A3%E6%9E%90%E7%AC%AC3%E5%A5%97.pdf"
+    },
+    {
+      "path": "四级真题/2025.06/答案解析/cet4_2025_06_1_ans.pdf",
+      "aliases": [],
+      "sha": "d8a12b763cf503e69dd524749bd748833090263d",
+      "size": 4459701,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%9B%9B%E7%BA%A7%E7%9C%9F%E9%A2%98/2025.06/%E7%AD%94%E6%A1%88%E8%A7%A3%E6%9E%90/cet4_2025_06_1_ans.pdf"
+    },
+    {
+      "path": "四级真题/2025.06/答案解析/cet4_2025_06_2_ans.pdf",
+      "aliases": [],
+      "sha": "cdf8866253dcc633029574f67943837c4c00b29b",
+      "size": 3800243,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%9B%9B%E7%BA%A7%E7%9C%9F%E9%A2%98/2025.06/%E7%AD%94%E6%A1%88%E8%A7%A3%E6%9E%90/cet4_2025_06_2_ans.pdf"
+    },
+    {
+      "path": "四级真题/2025.06/答案解析/cet4_2025_06_3_ans.pdf",
+      "aliases": [],
+      "sha": "cbad1e989c956dfe957dfff24285ef0fbfee967e",
+      "size": 2364225,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%9B%9B%E7%BA%A7%E7%9C%9F%E9%A2%98/2025.06/%E7%AD%94%E6%A1%88%E8%A7%A3%E6%9E%90/cet4_2025_06_3_ans.pdf"
+    },
+    {
+      "path": "四级真题/2025.12/真题PDF/cet4_2025_12_1.pdf",
+      "aliases": [],
+      "sha": "cd57d9948bd3617aa9a25865353e0b7bcf74d54d",
+      "size": 312784,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%9B%9B%E7%BA%A7%E7%9C%9F%E9%A2%98/2025.12/%E7%9C%9F%E9%A2%98PDF/cet4_2025_12_1.pdf"
+    },
+    {
+      "path": "四级真题/2025.12/真题PDF/cet4_2025_12_2.pdf",
+      "aliases": [],
+      "sha": "b5477b31807efd2147450044a481682650f097d8",
+      "size": 317605,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%9B%9B%E7%BA%A7%E7%9C%9F%E9%A2%98/2025.12/%E7%9C%9F%E9%A2%98PDF/cet4_2025_12_2.pdf"
+    },
+    {
+      "path": "四级真题/2025.12/真题PDF/cet4_2025_12_3.pdf",
+      "aliases": [],
+      "sha": "9ab77f6a86e6a19b070de413d324773829cc5f66",
+      "size": 291007,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%9B%9B%E7%BA%A7%E7%9C%9F%E9%A2%98/2025.12/%E7%9C%9F%E9%A2%98PDF/cet4_2025_12_3.pdf"
+    },
+    {
+      "path": "四级真题/2025.12/答案解析/cet4_2025_12_1_ans.pdf",
+      "aliases": [],
+      "sha": "122620f5aaf143836a45351c31e422a9c3bbe8a2",
+      "size": 4391938,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%9B%9B%E7%BA%A7%E7%9C%9F%E9%A2%98/2025.12/%E7%AD%94%E6%A1%88%E8%A7%A3%E6%9E%90/cet4_2025_12_1_ans.pdf"
+    },
+    {
+      "path": "四级真题/2025.12/答案解析/cet4_2025_12_2_ans.pdf",
+      "aliases": [],
+      "sha": "b141e2cfc0ed3a8f0e70ad00395f5f16b9d6d970",
+      "size": 4428826,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%9B%9B%E7%BA%A7%E7%9C%9F%E9%A2%98/2025.12/%E7%AD%94%E6%A1%88%E8%A7%A3%E6%9E%90/cet4_2025_12_2_ans.pdf"
+    },
+    {
+      "path": "四级真题/2025.12/答案解析/cet4_2025_12_3_ans.pdf",
+      "aliases": [],
+      "sha": "f8b7d16d303ae89728b8189ae83c58d6cfc9fd9c",
+      "size": 2745027,
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/33acccdc09c4718860d67da3ac34ec0937b21c52/%E5%9B%9B%E7%BA%A7%E7%9C%9F%E9%A2%98/2025.12/%E7%AD%94%E6%A1%88%E8%A7%A3%E6%9E%90/cet4_2025_12_3_ans.pdf"
+    }
+  ]
+}

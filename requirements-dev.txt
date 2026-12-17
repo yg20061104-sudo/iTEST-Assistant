@@ -1,0 +1,2 @@
+-r requirements-chatgpt.txt
+PyYAML>=6,<7

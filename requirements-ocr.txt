@@ -1,0 +1,2 @@
+-r requirements-chatgpt.txt
+rapidocr-onnxruntime==1.4.4

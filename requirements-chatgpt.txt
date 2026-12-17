@@ -1,0 +1,10 @@
+# Minimal runtime for the ChatGPT-plan route; legacy API providers are optional.
+husky_spider_utils==0.1.5
+requests==2.32.3
+PyJWT[crypto]>=2.8,<3
+PyQt5>=5.15,<6
+loguru==0.7.3
+pydub==0.25.1
+vosk==0.3.45
+PyMuPDF>=1.25.3,<2
+striprtf>=0.0.26,<1
